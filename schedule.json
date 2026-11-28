@@ -247,6 +247,19 @@
     "instagram": "In SQLite, use ? for the value and pass the data separately to execute().\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 21 — Kimiko Ishizaka, CC0.\n\n#Security #SQLite #TechExplained"
   },
   {
+    "date": "2026-12-14",
+    "time": "18:00",
+    "week": "2026-W51-pm",
+    "slug": "jwt-three-parts",
+    "video": "videos/jwt-three-parts.mp4",
+    "youtube": {
+      "title": "What Is Inside Your Login Token? Three Blobs, Two Dots",
+      "description": "A JWT is three base64url parts glued with two dots: header, payload, signature.\nThe payload is only encoded, not encrypted — anyone holding the token can read it.\nThis token is a toy, made on screen for dev@example.com, a reserved example address.\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 7 in E-flat major, BWV 852 — Kimiko Ishizaka, CC0.\n#Shorts #Security #JWT #Programming"
+    },
+    "tiktok": "Your login token is not a secret box. Decoding it takes one line. Here is what is really inside.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 7 in E-flat major, BWV 852 — Kimiko Ishizaka, CC0.\n\n#Security #JWT #Programming #LearnIT",
+    "instagram": "Header, payload, signature: the three parts of a JWT, decoded by hand on a toy token.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 7 in E-flat major, BWV 852 — Kimiko Ishizaka, CC0.\n\n#Security #JWT #TechExplained"
+  },
+  {
     "date": "2026-12-15",
     "time": "10:00",
     "week": "2026-W50",
@@ -258,6 +271,19 @@
     },
     "tiktok": "8 characters picked randomly from 95 printable ASCII characters (including space) give 52.56 bits. 5 words picked randomly from EFF's 7,776-word list give 64.62 bits. Each pick is independent and equally likely.\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 19 — Kimiko Ishizaka, CC0.\n\n#Security #Passwords #TechExplained",
     "instagram": "Entropy depends on how you choose each character or word. These numbers assume independent uniform draws.\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 19 — Kimiko Ishizaka, CC0.\n\n#Security #Passwords #TechExplained"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "18:00",
+    "week": "2026-W51-pm",
+    "slug": "jwt-alg-none",
+    "video": "videos/jwt-alg-none.mp4",
+    "youtube": {
+      "title": "One Word, No Signature: The alg none Login Trick",
+      "description": "A verifier that lets the token's own header pick the algorithm accepts a token with alg set to none and an empty signature.\nOur toy server shows the mistake, then the fix: pin the allowed algorithm on the verifier, as RFC 8725 requires.\nThe token is made and broken on our own toy server at 127.0.0.1.\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 21 in B-flat major, BWV 866 — Kimiko Ishizaka, CC0.\n#Shorts #Security #JWT #Programming"
+    },
+    "tiktok": "Delete the signature, say \"no algorithm\" — and one kind of verifier logs you in. The fix is one line.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 21 in B-flat major, BWV 866 — Kimiko Ishizaka, CC0.\n\n#Security #JWT #Programming #LearnIT",
+    "instagram": "alg none: the classic token trick, on a toy server, with the one-line fix.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 21 in B-flat major, BWV 866 — Kimiko Ishizaka, CC0.\n\n#Security #JWT #TechExplained"
   },
   {
     "date": "2026-12-16",
@@ -273,6 +299,19 @@
     "instagram": "A public exchange can establish a shared secret. This example uses tiny numbers to show the math.\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 25 — Kimiko Ishizaka, CC0.\n\n#Cryptography #DiffieHellman #TechExplained"
   },
   {
+    "date": "2026-12-16",
+    "time": "18:00",
+    "week": "2026-W51-pm",
+    "slug": "hmac-what-is",
+    "video": "videos/hmac-what-is.mp4",
+    "youtube": {
+      "title": "HMAC: One Shared Key, a Tamper Tag for Any File",
+      "description": "A shared key plus SHA-256 gives a 64-hex-character tag for a 10-byte file.\nChanging one byte changed 62 of the 64 tag characters.\nThe tag proves integrity — it does not encrypt the file.\nMusic: Goldberg Variations, BWV 988: Variatio 5 — Kimiko Ishizaka, CC0.\n#Shorts #Cryptography #HMAC #Programming"
+    },
+    "tiktok": "One flipped byte, and 62 of 64 tag characters change. This is HMAC, in one real command.\n\nMusic: Goldberg Variations, BWV 988: Variatio 5 — Kimiko Ishizaka, CC0.\n\n#Cryptography #HMAC #Programming #LearnIT",
+    "instagram": "A key, a file, a tamper tag: HMAC-SHA-256 measured on a toy file.\n\nMusic: Goldberg Variations, BWV 988: Variatio 5 — Kimiko Ishizaka, CC0.\n\n#Cryptography #HMAC #TechExplained"
+  },
+  {
     "date": "2026-12-17",
     "time": "10:00",
     "week": "2026-W51",
@@ -284,6 +323,19 @@
     },
     "tiktok": "One input size, four growth rates. What takes 1 step and what takes a trillion?\n\nMusic: Prelude in F major, BWV 856 — Kimiko Ishizaka, CC0.\n\n#Algorithms #BigO #TechExplained",
     "instagram": "Watch the step counts for one access, repeated halving, one pass and all ordered pairs.\n\nMusic: Prelude in F major, BWV 856 — Kimiko Ishizaka, CC0.\n\n#Algorithms #BigO #TechExplained"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "18:00",
+    "week": "2026-W51-pm",
+    "slug": "cookie-flags-secure-httponly",
+    "video": "videos/cookie-flags-secure-httponly.mp4",
+    "youtube": {
+      "title": "Two Words in Set-Cookie Make the Cookie Harder to Steal",
+      "description": "A session cookie without flags is readable by scripts and rides plain HTTP.\nRFC 6265: HttpOnly keeps the cookie away from script APIs; Secure restricts it to secure channels.\nOur curl demo on 127.0.0.1: the naked cookie is stored and sent, the flagged one is dropped.\nMusic: Goldberg Variations, BWV 988: Variatio 8 — Kimiko Ishizaka, CC0.\n#Shorts #Security #WebDev #Programming"
+    },
+    "tiktok": "Two words in one header, and a whole class of cookie theft gets harder. Watch curl prove it.\n\nMusic: Goldberg Variations, BWV 988: Variatio 8 — Kimiko Ishizaka, CC0.\n\n#Security #WebDev #Programming #LearnIT",
+    "instagram": "Set-Cookie with and without HttpOnly; Secure — same session value, very different trip.\n\nMusic: Goldberg Variations, BWV 988: Variatio 8 — Kimiko Ishizaka, CC0.\n\n#Security #WebDev #TechExplained"
   },
   {
     "date": "2026-12-18",
@@ -299,6 +351,19 @@
     "instagram": "The float sum and the float literal 0.3 are one representable value apart. Use a tolerance or decimal arithmetic, depending on the task.\n\nMusic: Prelude in F-sharp major, BWV 858 — Kimiko Ishizaka, CC0.\n\n#Python #FloatingPoint #TechExplained"
   },
   {
+    "date": "2026-12-18",
+    "time": "18:00",
+    "week": "2026-W51-pm",
+    "slug": "cert-chain-explained",
+    "video": "videos/cert-chain-explained.mp4",
+    "youtube": {
+      "title": "Your Browser Checks Three Certificates, Not One",
+      "description": "A server delivers leaf, intermediate and root-of-the-chain certificates; each one names its issuer.\nopenssl verify accepts our toy chain with the root in the trust store — and rejects it without.\nRFC 5280 calls this path validation; the trust anchor is an input, not something the wire proves.\nMusic: Goldberg Variations, BWV 988: Variatio 20 — Kimiko Ishizaka, CC0.\n#Shorts #Cryptography #Security #TechExplained"
+    },
+    "tiktok": "Take the root away and the same browser check collapses. That is what \"trusted\" really means.\n\nMusic: Goldberg Variations, BWV 988: Variatio 20 — Kimiko Ishizaka, CC0.\n\n#Cryptography #Security #TechExplained #LearnIT",
+    "instagram": "Leaf, intermediate, root: the three-certificate chain, built and verified on throwaway keys.\n\nMusic: Goldberg Variations, BWV 988: Variatio 20 — Kimiko Ishizaka, CC0.\n\n#Cryptography #Security #TechExplained"
+  },
+  {
     "date": "2026-12-19",
     "time": "10:00",
     "week": "2026-W51",
@@ -312,6 +377,19 @@
     "instagram": "Follow factorial(3) down to its base case, then watch the stack unwind as Python returns 1, 2 and 6.\n\nMusic: Prelude in F-sharp minor, BWV 859 — Kimiko Ishizaka, CC0.\n\n#Python #Recursion #TechExplained"
   },
   {
+    "date": "2026-12-19",
+    "time": "18:00",
+    "week": "2026-W51-pm",
+    "slug": "cert-expiry-days",
+    "video": "videos/cert-expiry-days.mp4",
+    "youtube": {
+      "title": "Certificates Have a Best-Before Date. Read It.",
+      "description": "Every certificate carries notBefore and notAfter (RFC 5280).\nIn our toy run: a 30-day certificate, an expired one rejected with \"certificate has expired\",\nand a future one rejected with a hint that the clock may be wrong.\nCount the days left; renew before notAfter.\nMusic: Goldberg Variations, BWV 988: Variatio 26 — Kimiko Ishizaka, CC0.\n#Shorts #Security #Cryptography #TechExplained"
+    },
+    "tiktok": "Certificates expire quietly. Here is the exact command to read their dates — and what failure looks like.\n\nMusic: Goldberg Variations, BWV 988: Variatio 26 — Kimiko Ishizaka, CC0.\n\n#Security #Cryptography #TechExplained #LearnIT",
+    "instagram": "notBefore, notAfter, and the two ways a date check fails — on our own toy certificates.\n\nMusic: Goldberg Variations, BWV 988: Variatio 26 — Kimiko Ishizaka, CC0.\n\n#Security #Cryptography #TechExplained"
+  },
+  {
     "date": "2026-12-20",
     "time": "10:00",
     "week": "2026-W51",
@@ -323,6 +401,19 @@
     },
     "tiktok": "A and E land in the same bucket in this tiny table. Watch it find the right value anyway.\n\nMusic: Fugue in G major, BWV 860 — Kimiko Ishizaka, CC0.\n\n#Algorithms #HashTable #TechExplained",
     "instagram": "A toy hash sends two keys to one bucket. Separate chaining keeps both key–value pairs so a lookup can still find the right one.\n\nMusic: Fugue in G major, BWV 860 — Kimiko Ishizaka, CC0.\n\n#Algorithms #HashTable #TechExplained"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "18:00",
+    "week": "2026-W51-pm",
+    "slug": "ssh-known-hosts",
+    "video": "videos/ssh-known-hosts.mp4",
+    "youtube": {
+      "title": "SSH Shows a Fingerprint. Don't Type yes Blindly.",
+      "description": "On first connect, ssh presents a fingerprint of the server's public key (OpenSSH man page).\nTyping yes stores the key in known_hosts; hostnames can be stored hashed.\nCompare the fingerprint on a second channel when you can — and treat a changed key as an alarm.\nMusic: Goldberg Variations, BWV 988: Variatio 29 — Kimiko Ishizaka, CC0.\n#Shorts #Security #SSH #TechExplained"
+    },
+    "tiktok": "That yes/no fingerprint prompt on first SSH — what you are really agreeing to, in 40 seconds.\n\nMusic: Goldberg Variations, BWV 988: Variatio 29 — Kimiko Ishizaka, CC0.\n\n#Security #SSH #TechExplained #LearnIT",
+    "instagram": "Fingerprint, prompt, receipt: what actually happens when you type yes to SSH.\n\nMusic: Goldberg Variations, BWV 988: Variatio 29 — Kimiko Ishizaka, CC0.\n\n#Security #SSH #TechExplained"
   },
   {
     "date": "2026-12-21",
