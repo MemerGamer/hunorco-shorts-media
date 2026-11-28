@@ -156,6 +156,19 @@
     "instagram": "TCP retransmits missing bytes. UDP gives the app individual datagrams and leaves any recovery to higher layers.\n\nMusic: Prelude in E-flat major, BWV 852 — Kimiko Ishizaka, CC0.\n\n#TCP #UDP #Networking"
   },
   {
+    "date": "2026-12-07",
+    "time": "18:00",
+    "week": "2026-W50-pm",
+    "slug": "disk-magic-numbers",
+    "video": "videos/disk-magic-numbers.mp4",
+    "youtube": {
+      "title": "Every File Starts With a Signature",
+      "description": "The first bytes of a file announce its type: PNG, ZIP and PDF all start with fixed signatures.\nWe made one file of each, read the bytes, then renamed a PNG to .pdf - the file command still recognized it.\nMusic: Nocturne No. 2 in E-flat major, Op. 9 No. 2 — Peter Johnston, CC0.\n#Shorts #Linux #Fundamentals #TechExplained"
+    },
+    "tiktok": "Your computer reads the first bytes, not the file extension. Here are the signatures of PNG, ZIP and PDF.\n\nMusic: Nocturne No. 2 in E-flat major, Op. 9 No. 2 — Peter Johnston, CC0.\n\n#Linux #Tech #Fundamentals #LearnIT",
+    "instagram": "Rename a PNG to .pdf and the file command still says PNG. Files start with byte signatures.\n\nMusic: Nocturne No. 2 in E-flat major, Op. 9 No. 2 — Peter Johnston, CC0.\n\n#Linux #Tech #LearnIT"
+  },
+  {
     "date": "2026-12-08",
     "time": "10:00",
     "week": "2026-W49",
@@ -167,6 +180,19 @@
     },
     "tiktok": "Trim leading zeros. Use :: once for the longest run of two or more all-zero groups. If runs tie, choose the first.\n\nMusic: Prelude in E major, BWV 854 — Kimiko Ishizaka, CC0.\n\n#IPv6 #Networking #TechExplained",
     "instagram": "Follow one IPv6 address from eight padded hex groups to its canonical short form, 2001:db8::42:0:7.\n\nMusic: Prelude in E major, BWV 854 — Kimiko Ishizaka, CC0.\n\n#IPv6 #Networking #TechExplained"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "18:00",
+    "week": "2026-W50-pm",
+    "slug": "inode-what-is",
+    "video": "videos/inode-what-is.mp4",
+    "youtube": {
+      "title": "Your Filename Is a Label. This Number Is the File.",
+      "description": "A filename is a label pointing to an inode. Hard links add a second label to the same file.\nWe show ls -i, ln, and the link count dropping from 2 to 1 when one name is removed.\nMusic: Nocturne in G minor, Op. 37 No. 1 — Constantin Stephan, CC0.\n#Shorts #Linux #Fundamentals #TechExplained"
+    },
+    "tiktok": "Delete a file and you may only lose a name. The inode is the file; names are labels.\n\nMusic: Nocturne in G minor, Op. 37 No. 1 — Constantin Stephan, CC0.\n\n#Linux #Tech #Fundamentals #LearnIT",
+    "instagram": "Two names, one inode: hard links explained with ls -i and the link count.\n\nMusic: Nocturne in G minor, Op. 37 No. 1 — Constantin Stephan, CC0.\n\n#Linux #Tech #LearnIT"
   },
   {
     "date": "2026-12-09",
@@ -182,6 +208,19 @@
     "instagram": "Traceroute starts with a small TTL and increases it. Routers that discard expired probes can reply with ICMP Time Exceeded.\n\nMusic: Prelude in E minor, BWV 855 — Kimiko Ishizaka, CC0.\n\n#Traceroute #IPv4 #Networking"
   },
   {
+    "date": "2026-12-09",
+    "time": "18:00",
+    "week": "2026-W50-pm",
+    "slug": "file-timestamps-mtime",
+    "video": "videos/file-timestamps-mtime.mp4",
+    "youtube": {
+      "title": "cp and mv Treat Timestamps Differently",
+      "description": "atime, mtime, ctime: what each one means, and what cp and mv do to them.\nA copy gets a fresh mtime. A move keeps mtime but ctime changes. cp -p preserves the original times.\nMusic: Nocturne in F-sharp major, Op. 15 No. 2 — Vadim Chaimovich, CC0.\n#Shorts #Linux #Fundamentals #TechExplained"
+    },
+    "tiktok": "Copying a file changes its mtime; moving it does not. Three timestamps, three rules.\n\nMusic: Nocturne in F-sharp major, Op. 15 No. 2 — Vadim Chaimovich, CC0.\n\n#Linux #Tech #Fundamentals #LearnIT",
+    "instagram": "cp vs mv: which timestamps survive? atime, mtime and ctime explained.\n\nMusic: Nocturne in F-sharp major, Op. 15 No. 2 — Vadim Chaimovich, CC0.\n\n#Linux #Tech #LearnIT"
+  },
+  {
     "date": "2026-12-10",
     "time": "10:00",
     "week": "2026-W50",
@@ -193,6 +232,19 @@
     },
     "tiktok": "Same demo password, two salts. The Argon2id hash prefixes are 2aedd0bf and 0c9385df.\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 2 — Kimiko Ishizaka, CC0.\n\n#Security #PasswordHashing #TechExplained",
     "instagram": "A fresh random salt for every hash makes attackers do separate guessing work for each salt.\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 2 — Kimiko Ishizaka, CC0.\n\n#Security #PasswordHashing #TechExplained"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "18:00",
+    "week": "2026-W50-pm",
+    "slug": "du-vs-df",
+    "video": "videos/du-vs-df.mp4",
+    "youtube": {
+      "title": "Deleted, but df Says the Disk Is Still Full",
+      "description": "du reports 0, df says the space is still used. Both are right.\nWe wrote 256 MiB, deleted the name while Python held the file open, and watched df stay high until the close.\nMusic: Nocturne in B major, Op. 62 No. 1 — Olga Gurevich, CC0.\n#Shorts #Linux #Fundamentals #TechExplained"
+    },
+    "tiktok": "A deleted file can still hold its space if a program keeps it open. du vs df, measured.\n\nMusic: Nocturne in B major, Op. 62 No. 1 — Olga Gurevich, CC0.\n\n#Linux #Tech #Fundamentals #LearnIT",
+    "instagram": "du counts files. df counts space. A deleted-but-open file sits between them.\n\nMusic: Nocturne in B major, Op. 62 No. 1 — Olga Gurevich, CC0.\n\n#Linux #Tech #LearnIT"
   },
   {
     "date": "2026-12-11",
@@ -208,6 +260,19 @@
     "instagram": "An encrypted connection can lead to a phishing site. Check the address and verify the request.\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 9 — Kimiko Ishizaka, CC0.\n\n#Security #HTTPS #TechExplained"
   },
   {
+    "date": "2026-12-11",
+    "time": "18:00",
+    "week": "2026-W50-pm",
+    "slug": "checksum-verify-download",
+    "video": "videos/checksum-verify-download.mp4",
+    "youtube": {
+      "title": "One Flipped Bit, a Totally Different Hash",
+      "description": "sha256sum of a 1 MiB file: 64 hex digits. We flip one bit halfway through and the fingerprint changes completely.\nThen sha256sum -c flags the copy as FAILED. Publishers print these sums so you can verify downloads.\nMusic: Scenes from Childhood, Op. 15 No. 13: The Poet Speaks — Musopen recording, public domain.\n#Shorts #Linux #Fundamentals #TechExplained"
+    },
+    "tiktok": "One flipped bit in one byte, and the SHA-256 is a completely different fingerprint.\n\nMusic: Scenes from Childhood, Op. 15 No. 13: The Poet Speaks — Musopen recording, public domain.\n\n#Linux #Tech #Fundamentals #LearnIT",
+    "instagram": "SHA-256 catches a single flipped bit. Verify your downloads with sha256sum -c.\n\nMusic: Scenes from Childhood, Op. 15 No. 13: The Poet Speaks — Musopen recording, public domain.\n\n#Linux #Tech #LearnIT"
+  },
+  {
     "date": "2026-12-12",
     "time": "10:00",
     "week": "2026-W50",
@@ -221,6 +286,19 @@
     "instagram": "The RFC 6238 SHA-1 test at 59 seconds gives 287082 when formatted as a six-digit TOTP.\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 13 — Kimiko Ishizaka, CC0.\n\n#Cryptography #TOTP #TechExplained"
   },
   {
+    "date": "2026-12-12",
+    "time": "18:00",
+    "week": "2026-W50-pm",
+    "slug": "strings-hidden-text",
+    "video": "videos/strings-hidden-text.mp4",
+    "youtube": {
+      "title": "strings Can Read Text You Thought Was Gone",
+      "description": "We typed a demo passphrase in vim, killed the editor, and strings found the line in the swap file.\nThe saved file stayed empty. Exit normally and vim removes the swap; a crash usually leaves it.\nMusic: Nocturne in G major, Op. 37 No. 2 — Olga Gurevich, CC0.\n#Shorts #Linux #Security #TechExplained"
+    },
+    "tiktok": "Never saved is not deleted. A crashed vim leaves a swap file that strings can still read.\n\nMusic: Nocturne in G major, Op. 37 No. 2 — Olga Gurevich, CC0.\n\n#Linux #Security #Tech #LearnIT",
+    "instagram": "strings turns binary files into readable text - including vim's swap file.\n\nMusic: Nocturne in G major, Op. 37 No. 2 — Olga Gurevich, CC0.\n\n#Linux #Security #LearnIT"
+  },
+  {
     "date": "2026-12-13",
     "time": "10:00",
     "week": "2026-W50",
@@ -232,6 +310,19 @@
     },
     "tiktok": "In example.com.login.example.net, start at the right of the hostname. The domain here is example.net.\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 15 — Kimiko Ishizaka, CC0.\n\n#Security #Phishing #TechExplained",
     "instagram": "Find the hostname before signing in. In this example the .net suffix leads you to example.net.\n\nMusic: J. S. Bach, Goldberg Variations, BWV 988, Variation 15 — Kimiko Ishizaka, CC0.\n\n#Security #Phishing #TechExplained"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "18:00",
+    "week": "2026-W50-pm",
+    "slug": "git-dangling-objects",
+    "video": "videos/git-dangling-objects.mp4",
+    "youtube": {
+      "title": "git reset --hard Deleted It. .git Kept the Receipt",
+      "description": "git reset --hard HEAD~1 dropped the last commit from log - but .git still had the objects.\ngit fsck --lost-found lists the dangling commit and the reflog shows the way back; one reset restores it.\nMusic: Nocturne in C minor, Op. 48 No. 1 — Luke Faulkner, CC0.\n#Shorts #Git #VersionControl #TechExplained"
+    },
+    "tiktok": "git reset --hard deleted my commit. The reflog and fsck kept the receipt.\n\nMusic: Nocturne in C minor, Op. 48 No. 1 — Luke Faulkner, CC0.\n\n#Git #VersionControl #Tech #LearnIT",
+    "instagram": "Deleted a commit with reset --hard? fsck --lost-found and the reflog can bring it back.\n\nMusic: Nocturne in C minor, Op. 48 No. 1 — Luke Faulkner, CC0.\n\n#Git #VersionControl #LearnIT"
   },
   {
     "date": "2026-12-14",
