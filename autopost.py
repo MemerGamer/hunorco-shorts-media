@@ -120,7 +120,8 @@ def main() -> int:
         taken = {p["dueAt"][:16] for p in mine if p.get("dueAt")}
         queued = sum(p["status"] in ("scheduled", "sending") for p in mine)
         added = 0
-        for e in sched:
+        # Sorted by due time so that a second daily slot (e.g. 18:00) interleaves with the 10:00 posts.
+        for e in sorted(sched, key=due):
             if queued >= MAX_QUEUED:
                 break
             t = due(e)
