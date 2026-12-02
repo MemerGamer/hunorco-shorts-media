@@ -1157,6 +1157,19 @@
     "instagram": "A bubble in the pipeline, and how reordering fills it.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 27 (Canone alla Nona) — Kimiko Ishizaka, CC0.\n\n#CPU #ComputerScience #Programming #LearnIT"
   },
   {
+    "date": "2027-01-25",
+    "time": "18:00",
+    "week": "2027-W05-pm",
+    "slug": "git-blob-tree-commit",
+    "video": "videos/git-blob-tree-commit.mp4",
+    "youtube": {
+      "title": "How Git Saves Commits Without Diffs: Blobs, Trees, Commits",
+      "description": "Git commits do not store line-by-line diffs. One single-file commit writes three hashed objects: a blob (file bytes without a filename), a tree (mode, name, and blob ID), and a commit (top tree, parent IDs, author, committer, and message).\nGit calculates diffs on the fly when you inspect a commit, reuses blobs for unchanged files, has annotated tags as its fourth object type, and can later pack objects into deltas with git gc.\nMusic: Nocturne in F-sharp minor, Op. 48 No. 2 — Luke Faulkner, CC0.\n#Shorts #Git #VersionControl #Programming"
+    },
+    "tiktok": "Git commits do not store diffs. Watch one commit turn into a blob, a tree, and a commit object.\n\nMusic: Nocturne in F-sharp minor, Op. 48 No. 2 — Luke Faulkner, CC0.\n\n#Git #VersionControl #TechExplained #LearnIT",
+    "instagram": "Inside .git/objects: blob holds bytes, tree holds names, commit links the snapshot.\n\nMusic: Nocturne in F-sharp minor, Op. 48 No. 2 — Luke Faulkner, CC0.\n\n#Git #Programming #TechExplained"
+  },
+  {
     "date": "2027-01-26",
     "time": "10:00",
     "week": "2027-W04",
@@ -1168,6 +1181,19 @@
     },
     "tiktok": "Two threads on one core: one test got about 1.8 times the work done, another got less done than with one thread.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 30 (Quodlibet) — Kimiko Ishizaka, CC0.\n\n#CPU #Computers #Performance #LearnIT",
     "instagram": "16 logical CPUs, 8 physical cores: what the two numbers mean.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 30 (Quodlibet) — Kimiko Ishizaka, CC0.\n\n#CPU #Computers #Performance #LearnIT"
+  },
+  {
+    "date": "2027-01-26",
+    "time": "18:00",
+    "week": "2027-W05-pm",
+    "slug": "git-three-way-merge",
+    "video": "videos/git-three-way-merge.mp4",
+    "youtube": {
+      "title": "Why Git Needs the Common Ancestor to Merge Two Branches",
+      "description": "Comparing only two branch tips cannot tell you which branch changed a line and which left it alone.\nGit runs git merge-base to find the common ancestor, compares both branches against that base, merges non-overlapping edits cleanly with the default ort strategy, and writes conflict markers when both changed the same region.\nMusic: Nocturne in F major, Op. 15 No. 1 — Luke Faulkner, CC0.\n#Shorts #Git #VersionControl #Programming"
+    },
+    "tiktok": "Why can't Git merge two branches with a 2-way diff? Without the common ancestor, it can't tell who changed what.\n\nMusic: Nocturne in F major, Op. 15 No. 1 — Luke Faulkner, CC0.\n\n#Git #VersionControl #TechExplained #LearnIT",
+    "instagram": "Base + branch A + branch B: why Git needs a 3-way merge instead of a 2-way diff.\n\nMusic: Nocturne in F major, Op. 15 No. 1 — Luke Faulkner, CC0.\n\n#Git #Programming #TechExplained"
   },
   {
     "date": "2027-01-27",
@@ -1183,6 +1209,19 @@
     "instagram": "Little-endian and big-endian: same number, two byte orders.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 16 (Ouverture) — Kimiko Ishizaka, CC0.\n\n#Programming #Computers #Networking #LearnToCode"
   },
   {
+    "date": "2027-01-27",
+    "time": "18:00",
+    "week": "2027-W05-pm",
+    "slug": "git-bisect-binary-search",
+    "video": "videos/git-bisect-binary-search.mp4",
+    "youtube": {
+      "title": "Find the Commit That Broke Tests in 4 Steps Out of 16",
+      "description": "Instead of checking 16 commits one by one, git bisect runs binary search across your commit history.\nGiven a known good commit (c01) and bad HEAD (c16), git bisect run ./test.sh tests c08 (good), c12 (bad), c10 (good), and c11 (bad) — pinpointing the exact regression commit in 4 steps.\nTip: exit 125 tells git bisect run to skip an untestable commit, and always finish with git bisect reset.\nMusic: Waltz in A minor, Op. 34 No. 2 — Luke Faulkner, CC0.\n#Shorts #Git #Debugging #VersionControl"
+    },
+    "tiktok": "Find the exact commit that broke your tests in 4 steps out of 16 using git bisect.\n\nMusic: Waltz in A minor, Op. 34 No. 2 — Luke Faulkner, CC0.\n\n#Git #Debugging #TechExplained #LearnIT",
+    "instagram": "16 commits → 4 checks (`c08`, `c12`, `c10`, `c11`): how git bisect binary-searches your history.\n\nMusic: Waltz in A minor, Op. 34 No. 2 — Luke Faulkner, CC0.\n\n#Git #Programming #TechExplained"
+  },
+  {
     "date": "2027-01-28",
     "time": "10:00",
     "week": "2027-W05",
@@ -1194,6 +1233,19 @@
     },
     "tiktok": "The biggest number stays on top without sorting everything. This is a max-heap.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 4 in C-sharp minor, BWV 849 — Kimiko Ishizaka, CC0.\n\n#Algorithms #DataStructures #Programming #LearnIT",
     "instagram": "Add at the end and move up. Remove the top and move down.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 4 in C-sharp minor, BWV 849 — Kimiko Ishizaka, CC0.\n\n#Algorithms #DataStructures #Programming #LearnIT"
+  },
+  {
+    "date": "2027-01-28",
+    "time": "18:00",
+    "week": "2027-W05-pm",
+    "slug": "gitignore-already-tracked",
+    "video": "videos/gitignore-already-tracked.mp4",
+    "youtube": {
+      "title": "Why Adding a File to .gitignore Does Not Stop Git Tracking It",
+      "description": ".gitignore only prevents untracked files from being tracked. If debug.log was already committed, editing it still shows \"M debug.log\" in git status.\nFix: run git rm --cached debug.log and commit to remove it from the index without deleting it from disk.\nNote: earlier commits still contain older versions of the file — if a secret was ever committed, rotate it and clean history.\nMusic: Waltz in A-flat major 'Farewell', Op. 69 No. 1 — Luke Faulkner, CC0.\n#Shorts #Git #VersionControl #Programming"
+    },
+    "tiktok": "Why .gitignore doesn't untrack an already-committed file — and the one git rm --cached command that fixes it without deleting your file.\n\nMusic: Waltz in A-flat major 'Farewell', Op. 69 No. 1 — Luke Faulkner, CC0.\n\n#Git #VersionControl #TechExplained #LearnIT",
+    "instagram": "Inside .gitignore vs Git's index: why tracked files ignore .gitignore and how git rm --cached untracks safely.\n\nMusic: Waltz in A-flat major 'Farewell', Op. 69 No. 1 — Luke Faulkner, CC0.\n\n#Git #Programming #TechExplained"
   },
   {
     "date": "2027-01-29",
@@ -1209,6 +1261,19 @@
     "instagram": "Partition, then repeat: quicksort on five numbers.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 12 in F minor, BWV 857 — Kimiko Ishizaka, CC0.\n\n#Algorithms #Sorting #Programming #LearnIT"
   },
   {
+    "date": "2027-01-29",
+    "time": "18:00",
+    "week": "2027-W05-pm",
+    "slug": "semver-caret-tilde",
+    "video": "videos/semver-caret-tilde.mp4",
+    "youtube": {
+      "title": "Why ^1.2.3 and ~1.2.3 Pick Very Different Package Upgrades",
+      "description": "In Semantic Versioning 2.0.0, versions follow MAJOR.MINOR.PATCH. Package managers like npm (node-semver) add ~ and ^ range operators on top:\n- ~1.2.3 allows patch updates (at or above 1.2.3 and below 1.3.0) — picking 1.2.9 from [1.2.3, 1.2.9, 1.3.0, 2.0.0].\n- ^1.2.3 allows non-breaking updates (at or above 1.2.3 and below 2.0.0) — picking 1.3.0.\nWatch out for 0.x: ^0.2.3 locks the leftmost non-zero digit and stops below 0.3.0.\nMusic: Waltz in B minor, Op. 69 No. 2 — Olga Gurevich, CC0.\n#Shorts #Coding #SemVer #Dependencies"
+    },
+    "tiktok": "Why ~1.2.3 picks 1.2.9 while ^1.2.3 picks 1.3.0 — and why ^0.2.3 behaves differently.\n\nMusic: Waltz in B minor, Op. 69 No. 2 — Olga Gurevich, CC0.\n\n#Coding #SemVer #TechExplained #LearnIT",
+    "instagram": "~1.2.3 vs ^1.2.3: one character decides whether your next install pulls minor features or patches only.\n\nMusic: Waltz in B minor, Op. 69 No. 2 — Olga Gurevich, CC0.\n\n#Coding #Programming #TechExplained"
+  },
+  {
     "date": "2027-01-30",
     "time": "10:00",
     "week": "2027-W05",
@@ -1222,6 +1287,19 @@
     "instagram": "Dijkstra's algorithm on a four-point graph, one update at a time.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 14 in F-sharp minor, BWV 859 — Kimiko Ishizaka, CC0.\n\n#Algorithms #Graphs #Programming #LearnIT"
   },
   {
+    "date": "2027-01-30",
+    "time": "18:00",
+    "week": "2027-W05-pm",
+    "slug": "dependency-diamond-conflict",
+    "video": "videos/dependency-diamond-conflict.mp4",
+    "youtube": {
+      "title": "Two Packages Disagree on a Third: Inside a Diamond Conflict",
+      "description": "A diamond dependency happens when your app depends on A and B, and both depend on C with incompatible version ranges (`^1.0.0` vs `^2.0.0`).\nIn flat single-version environments (like Python's pip), the intersection `[1.0.0, 1.4.0]` vs `[2.0.0, 2.1.0]` is empty, causing a resolution conflict.\nTwo real ways out: upgrade the lagging dependency to align on `2.1.0`, or (in ecosystems like npm for non-peer dependencies) nest separate copies inside `node_modules`.\nMusic: Waltz in C-sharp minor, Op. 64 No. 2 — Luke Faulkner, CC0.\n#Shorts #Coding #Dependencies #Python"
+    },
+    "tiktok": "You asked for two packages, and they disagree on a third. Inside a diamond dependency conflict — and the two ways out.\n\nMusic: Waltz in C-sharp minor, Op. 64 No. 2 — Luke Faulkner, CC0.\n\n#Coding #Dependencies #TechExplained #LearnIT",
+    "instagram": "Empty overlap: why flat resolvers fail on diamond conflicts, and how npm nests two copies.\n\nMusic: Waltz in C-sharp minor, Op. 64 No. 2 — Luke Faulkner, CC0.\n\n#Coding #Programming #TechExplained"
+  },
+  {
     "date": "2027-01-31",
     "time": "10:00",
     "week": "2027-W05",
@@ -1233,6 +1311,19 @@
     },
     "tiktok": "Same five numbers, two very different trees. The insertion order decides.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 18 in G-sharp minor, BWV 863 — Kimiko Ishizaka, CC0.\n\n#Algorithms #DataStructures #Programming #LearnIT",
     "instagram": "Building a binary search tree, one number at a time.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 18 in G-sharp minor, BWV 863 — Kimiko Ishizaka, CC0.\n\n#Algorithms #DataStructures #Programming #LearnIT"
+  },
+  {
+    "date": "2027-01-31",
+    "time": "18:00",
+    "week": "2027-W05-pm",
+    "slug": "lockfile-exact-pin",
+    "video": "videos/lockfile-exact-pin.mp4",
+    "youtube": {
+      "title": "Why the Same Version Range Installs Different Code Tomorrow",
+      "description": "A manifest range like `\"fmt-lite\": \"^1.2.0\"` means \"pick the latest matching version available right now\" — 1.2.3 today, 1.2.4 tomorrow after a new release.\nA lockfile freezes the exact version (`1.2.3`) and cryptographic integrity hash (`sha256` / `sha512`) so CI and teammates reproduce the identical tree, and commands like `npm ci` fail if `package.json` and `package-lock.json` disagree.\nNote: a lockfile verifies integrity, though keeping a local cache or mirror is still needed if an upstream package is removed.\nMusic: Scenes from Childhood, Op. 15 No. 5: Happiness — Musopen recording, public domain.\n#Shorts #Security #Dependencies #Programming"
+    },
+    "tiktok": "Why the same package.json installs 1.2.3 today and 1.2.4 tomorrow — and how lockfiles + hashes freeze your build.\n\nMusic: Scenes from Childhood, Op. 15 No. 5: Happiness — Musopen recording, public domain.\n\n#Security #Dependencies #TechExplained #LearnIT",
+    "instagram": "Version range today ≠ version range tomorrow. Inside lockfiles, integrity hashes, and reproducible installs.\n\nMusic: Scenes from Childhood, Op. 15 No. 5: Happiness — Musopen recording, public domain.\n\n#Security #Programming #TechExplained"
   },
   {
     "date": "2027-02-01",
