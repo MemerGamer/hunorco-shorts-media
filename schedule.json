@@ -702,6 +702,19 @@
     "instagram": "kB and KiB count different numbers of bytes. The same unit difference explains why 1 TB is about 931 GiB.\n\nMusic: Prelude in B major, BWV 868 — Kimiko Ishizaka, CC0.\n\n#ComputerScience #DataStorage #TechExplained"
   },
   {
+    "date": "2026-12-28",
+    "time": "18:00",
+    "week": "2027-W01-pm",
+    "slug": "firmware-to-kernel",
+    "video": "videos/firmware-to-kernel.mp4",
+    "youtube": {
+      "title": "What Happens Before Linux Even Starts? Measured on a Real PC",
+      "description": "Firmware 15.183 s, boot loader 7.915 s, kernel 9.137 s, userspace 35.369 s: one measured boot.\nLinux is only the third thing your PC runs after power-on.\nMeasured with systemd-analyze on our own machine; your numbers will differ.\nMusic: Goldberg Variations, BWV 988: Variatio 17 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n#Shorts #Linux #TechExplained #Fundamentals"
+    },
+    "tiktok": "Linux is not the first thing your PC runs. Firmware, then a boot loader, then the kernel — here is one boot, measured.\n\nMusic: Goldberg Variations, BWV 988: Variatio 17 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n\n#Linux #TechExplained #LearnIT",
+    "instagram": "Firmware, boot loader, kernel, userspace: our boot measured in four numbers with one command.\n\nMusic: Goldberg Variations, BWV 988: Variatio 17 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n\n#Linux #TechExplained #HowItWorks"
+  },
+  {
     "date": "2026-12-29",
     "time": "10:00",
     "week": "2026-W52",
@@ -713,6 +726,19 @@
     },
     "tiktok": "What does chmod 755 mean? Read, write, and execute have values 4, 2, and 1. Add them separately for owner, group, and others.\n\nMusic: Prelude in B minor, BWV 869 — Kimiko Ishizaka, CC0.\n\n#Linux #Unix #TechExplained",
     "instagram": "The digits in chmod 644 stand for three permission groups. See how they compare with 755 on the same file.\n\nMusic: Prelude in B minor, BWV 869 — Kimiko Ishizaka, CC0.\n\n#Linux #Unix #TechExplained"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "18:00",
+    "week": "2027-W01-pm",
+    "slug": "what-is-a-tty",
+    "video": "videos/what-is-a-tty.mp4",
+    "youtube": {
+      "title": "Your Sleek Terminal Is Pretending to Be 1970s Hardware",
+      "description": "tty prints the device file behind your terminal window: /dev/pts/N.\nCtrl-C is just a byte; the kernel translates it into SIGINT, and sleep dies with exit 130.\nDemonstrated in a real pseudo-terminal on our own machine.\nMusic: Gnossienne No. 1 — La Pianista, public domain.\n#Shorts #Linux #Terminal #TechExplained"
+    },
+    "tiktok": "Your fancy terminal emulates old text hardware. tty shows the kernel device behind it — and Ctrl-C is one byte the kernel turns into SIGINT.\n\nMusic: Gnossienne No. 1 — La Pianista, public domain.\n\n#Linux #Terminal #TechExplained #LearnIT",
+    "instagram": "Rows, columns and Ctrl-C: your terminal window is a kernel device file, and the kernel does the translating.\n\nMusic: Gnossienne No. 1 — La Pianista, public domain.\n\n#Linux #Terminal #HowItWorks"
   },
   {
     "date": "2026-12-30",
@@ -728,6 +754,19 @@
     "instagram": "How does Base64 turn Man into TWFu? It splits 24 bits into four groups of six and looks up each group.\n\nMusic: Nocturne in E minor, Op. posth. 72 no. 1 — Luke Faulkner, CC0.\n\n#Base64 #ComputerScience #TechExplained"
   },
   {
+    "date": "2026-12-30",
+    "time": "18:00",
+    "week": "2027-W01-pm",
+    "slug": "daemon-what-is",
+    "video": "videos/daemon-what-is.mp4",
+    "youtube": {
+      "title": "Some Programs Have No Terminal at All. TTY: ?",
+      "description": "In ps output, the daemons are the rows with ? in the TTY column.\nWe built a 10-line double-fork daemon on screen: new session, no controlling terminal, one tick per second.\nFind them with ps -o tty, stop them with a plain signal.\nMusic: Goldberg Variations, BWV 988: Variatio 14 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n#Shorts #Linux #Programming #TechExplained"
+    },
+    "tiktok": "Ever noticed ? in the TTY column of ps? Those are daemons: programs running with no terminal at all. We built one on screen.\n\nMusic: Goldberg Variations, BWV 988: Variatio 14 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n\n#Linux #Programming #LearnIT",
+    "instagram": "fork, detach, fork: how a program sheds its terminal and runs in the background, ticking into a log with no window at all.\n\nMusic: Goldberg Variations, BWV 988: Variatio 14 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n\n#Linux #Programming #HowItWorks"
+  },
+  {
     "date": "2026-12-31",
     "time": "10:00",
     "week": "2027-W01",
@@ -739,6 +778,19 @@
     },
     "tiktok": "One character, two programs. Watch four lines of text go through a Linux pipe.\n\nMusic: Goldberg Variations, BWV 988: Variatio 3 — Kimiko Ishizaka, CC0.\n\n#Linux #CommandLine #Bash #LearnToCode",
     "instagram": "A pipe sends one program's output straight into the next one. The programs run side by side.\n\nMusic: Goldberg Variations, BWV 988: Variatio 3 — Kimiko Ishizaka, CC0.\n\n#Linux #CommandLine #Bash #LearnToCode"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "18:00",
+    "week": "2027-W01-pm",
+    "slug": "static-vs-dynamic-linking",
+    "video": "videos/static-vs-dynamic-linking.mp4",
+    "youtube": {
+      "title": "Same C Program: 16 KB or 900 KB? One Linker Flag Decides",
+      "description": "The same two-line C program: 15,992 bytes by default, 907,088 bytes with -static.\nThe default borrows libc at startup; the static copy carries its own, and ldd says so.\nSizes measured on this machine (gcc 16, glibc 2.44); rebuild and yours will differ slightly.\nMusic: Nocturne in A-flat major, Op. 32 No. 2 — Olga Gurevich, public domain.\n#Shorts #C #Programming #TechExplained"
+    },
+    "tiktok": "One flag, fifty seven times bigger: gcc -static copies libc into your binary instead of borrowing it at startup.\n\nMusic: Nocturne in A-flat major, Op. 32 No. 2 — Olga Gurevich, public domain.\n\n#Programming #CLanguage #LearnIT",
+    "instagram": "Same hello.c, same output, two sizes: the linker decides whether libc is borrowed or carried.\n\nMusic: Nocturne in A-flat major, Op. 32 No. 2 — Olga Gurevich, public domain.\n\n#Programming #CLanguage #HowItWorks"
   },
   {
     "date": "2027-01-01",
@@ -754,6 +806,19 @@
     "instagram": "PIDs, fork, exec, zombies and orphans in one small process tree.\n\nMusic: Goldberg Variations, BWV 988: Variatio 7 — Kimiko Ishizaka, CC0.\n\n#Linux #OperatingSystems #Processes #LearnIT"
   },
   {
+    "date": "2027-01-01",
+    "time": "18:00",
+    "week": "2027-W01-pm",
+    "slug": "python-bytecode",
+    "video": "videos/python-bytecode.mp4",
+    "youtube": {
+      "title": "Your Python Is Compiled Too. Here Is the Bytecode.",
+      "description": "dis.dis shows one two-line function as four bytecode steps.\nThe compiled form is cached in __pycache__/ as a .pyc whose first four bytes are the magic number 2B 0E 0D 0A (Python 3.14 here).\nBytecode names and the magic change between Python versions — read your own.\nMusic: Goldberg Variations, BWV 988: Variatio 28 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n#Shorts #Python #Programming #TechExplained"
+    },
+    "tiktok": "Python is not interpreted line by line: it compiles to bytecode first, and dis.dis lets you watch it happen.\n\nMusic: Goldberg Variations, BWV 988: Variatio 28 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n\n#Python #Programming #LearnIT",
+    "instagram": "One Python line, four bytecode steps: load, load, multiply, return. The compiled copy lives in __pycache__ with a four-byte magic number.\n\nMusic: Goldberg Variations, BWV 988: Variatio 28 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n\n#Python #Programming #HowItWorks"
+  },
+  {
     "date": "2027-01-02",
     "time": "10:00",
     "week": "2027-W01",
@@ -767,6 +832,19 @@
     "instagram": "Shell variables, export, and the one-way trip from parent to child.\n\nMusic: Goldberg Variations, BWV 988: Variatio 10 — Kimiko Ishizaka, CC0.\n\n#Linux #Bash #Programming #LearnToCode"
   },
   {
+    "date": "2027-01-02",
+    "time": "18:00",
+    "week": "2027-W01-pm",
+    "slug": "time-sleep-late",
+    "video": "videos/time-sleep-late.mp4",
+    "youtube": {
+      "title": "Python's sleep(1) Never Wakes Early. It Is Always a Bit Late.",
+      "description": "Ten sleeps of one second: every one landed at or after 1.0, none early.\nOne hundred sleep(0.01) calls drifted +6 ms; sleeping toward a deadline drifted +0.07 ms.\nThe scheduler, not Python, decides the wake-up: POSIX says \"at least\", the Python docs say \"may be longer\".\nMusic: Goldberg Variations, BWV 988: Variatio 23 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n#Shorts #Python #Programming #TechExplained"
+    },
+    "tiktok": "time.sleep(1) never wakes early — and it is always a little late. Here is why, and the loop that stops the lateness from piling up.\n\nMusic: Goldberg Variations, BWV 988: Variatio 23 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n\n#Python #Programming #LearnIT",
+    "instagram": "Asked for 1.000000 s, got 1.000074 s. sleep is a minimum: the kernel timer wakes you, and scheduling adds the rest.\n\nMusic: Goldberg Variations, BWV 988: Variatio 23 a 2 Clav. — Kimiko Ishizaka, CC0 1.0.\n\n#Python #Programming #HowItWorks"
+  },
+  {
     "date": "2027-01-03",
     "time": "10:00",
     "week": "2027-W01",
@@ -778,6 +856,19 @@
     },
     "tiktok": "Reaching for kill -9 first? Your program gets no chance to clean up.\n\nMusic: Goldberg Variations, BWV 988: Variatio 12 — Kimiko Ishizaka, CC0.\n\n#Linux #DevOps #CommandLine #LearnIT",
     "instagram": "SIGTERM asks. SIGKILL cannot be caught. Know the difference before you stop a process.\n\nMusic: Goldberg Variations, BWV 988: Variatio 12 — Kimiko Ishizaka, CC0.\n\n#Linux #DevOps #CommandLine #LearnIT"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "18:00",
+    "week": "2027-W01-pm",
+    "slug": "dev-random-urandom",
+    "video": "videos/dev-random-urandom.mp4",
+    "youtube": {
+      "title": "Two Linux Random Devices, One Letter Apart. One Used to Wait.",
+      "description": "/dev/urandom returned one mebibyte in 0.003 s, and two draws never repeat.\n/dev/random may block for noise — since Linux 5.6, essentially only during early boot.\nToy demo on screen: a clock-seeded token repeats within the same second; os.urandom does not.\nMusic: Nocturne in B-flat minor, Op. 9 No. 1 — Olga Gurevich, public domain.\n#Shorts #Linux #Security #Programming"
+    },
+    "tiktok": "One letter separates two random devices — and the one that waits made key generation hang on old systems. Toy token demo inside.\n\nMusic: Nocturne in B-flat minor, Op. 9 No. 1 — Olga Gurevich, public domain.\n\n#Linux #Security #LearnIT",
+    "instagram": "urandom never waits; random may stop for noise. And a token seeded from the clock repeats itself within the same second — watch the toy demo.\n\nMusic: Nocturne in B-flat minor, Op. 9 No. 1 — Olga Gurevich, public domain.\n\n#Linux #Security #TechExplained"
   },
   {
     "date": "2027-01-04",
@@ -975,6 +1066,19 @@
     "instagram": "A database index is a sorted lookup structure. It speeds up the right queries and has a price.\n\nMusic: WTC Book 1: Fugue No. 11 in F major, BWV 856 — Kimiko Ishizaka, CC0.\n\n#SQL #Databases #Programming #LearnToCode"
   },
   {
+    "date": "2027-01-11",
+    "time": "18:00",
+    "week": "2027-W03-pm",
+    "slug": "timing-leak-compare",
+    "video": "videos/timing-leak-compare.mp4",
+    "youtube": {
+      "title": "An Early-Exit Compare Leaks Your Secret One Byte at a Time",
+      "description": "An early-return comparison stops at the first mismatch, so matching more leading bytes takes measurably longer (311 ns at 0/32 up to 812 ns at 31/32 on this PC).\nPython's hmac.compare_digest avoids content-based short-circuiting and stayed flat at 151 ns across every equal-length prefix.\nFix: use hmac.compare_digest for tokens, MACs and secrets — never a plain loop or ==.\nMusic: Gnossienne No. 2 — La Pianista, public domain.\n#Shorts #Security #Python #Programming"
+    },
+    "tiktok": "A normal string check stops early and leaks how many bytes matched. Measured in nanoseconds, plus the one-line fix.\n\nMusic: Gnossienne No. 2 — La Pianista, public domain.\n\n#Security #Python #Programming #LearnIT",
+    "instagram": "311 ns vs 812 ns: how an early-return check tells a clock how close your guess is.\n\nMusic: Gnossienne No. 2 — La Pianista, public domain.\n\n#Security #Python #TechExplained"
+  },
+  {
     "date": "2027-01-12",
     "time": "10:00",
     "week": "2027-W02",
@@ -986,6 +1090,19 @@
     },
     "tiktok": "One UPDATE worked, the next one failed. What happens if your code still commits?\n\nMusic: WTC Book 1: Fugue No. 16 in G minor, BWV 861 — Kimiko Ishizaka, CC0.\n\n#SQL #Databases #Programming #LearnToCode",
     "instagram": "BEGIN, COMMIT and ROLLBACK, shown with one small transfer between two accounts.\n\nMusic: WTC Book 1: Fugue No. 16 in G minor, BWV 861 — Kimiko Ishizaka, CC0.\n\n#SQL #Databases #Programming #LearnToCode"
+  },
+  {
+    "date": "2027-01-12",
+    "time": "18:00",
+    "week": "2027-W03-pm",
+    "slug": "xor-key-reuse",
+    "video": "videos/xor-key-reuse.mp4",
+    "youtube": {
+      "title": "Reuse a One-Time Pad Twice and the Key Cancels Out",
+      "description": "XORing two ciphertexts encrypted under the same pad cancels the key completely: c1 ^ c2 == p1 ^ p2.\nOn our 16-byte toy phrases (\"meet at the pier\" and \"meet at the dock\"), the first 12 bytes collapse to 00 and guessing \"pier\" recovers \"dock\".\nFix: never reuse a one-time pad, and never repeat a nonce with the same stream-cipher key.\nMusic: Gnossienne No. 3 — La Pianista, public domain.\n#Shorts #Cryptography #Security #Python"
+    },
+    "tiktok": "A one-time pad is unbreakable until you use it twice. Watch the key cancel right out in Python.\n\nMusic: Gnossienne No. 3 — La Pianista, public domain.\n\n#Cryptography #Security #Python #LearnIT",
+    "instagram": "c1 ^ c2 = p1 ^ p2: why reusing a keystream leaks both messages without touching the key.\n\nMusic: Gnossienne No. 3 — La Pianista, public domain.\n\n#Cryptography #Security #TechExplained"
   },
   {
     "date": "2027-01-13",
@@ -1001,6 +1118,19 @@
     "instagram": "Two joins, three users, and one WHERE clause that can surprise you.\n\nMusic: WTC Book 1: Fugue No. 19 in A major, BWV 864 — Kimiko Ishizaka, CC0.\n\n#SQL #Databases #Programming #LearnToCode"
   },
   {
+    "date": "2027-01-13",
+    "time": "18:00",
+    "week": "2027-W03-pm",
+    "slug": "birthday-hash-collision",
+    "video": "videos/birthday-hash-collision.mp4",
+    "youtube": {
+      "title": "Truncate SHA-256 to 16 Bits and Watch It Collide",
+      "description": "Truncating SHA-256 to 16 bits leaves 65,536 possible labels — yet item-151 and item-319 already collide on prefix 6019 after just 320 draws (measured in Python).\nJust like the birthday problem, any new item can match any earlier one: 320 items create 51,040 pairs.\nFix: keep full-width modern digests like SHA-256, whose generic collision strength is 128 bits (half the output width).\nMusic: Nocturne in G minor, Op. 15 No. 3 — Olga Gurevich, CC0.\n#Shorts #Cryptography #Python #ComputerScience"
+    },
+    "tiktok": "65,536 hash slots, and a collision arrived on draw 320. That is the birthday paradox inside truncated hashes.\n\nMusic: Nocturne in G minor, Op. 15 No. 3 — Olga Gurevich, CC0.\n\n#Cryptography #Python #Programming #LearnIT",
+    "instagram": "item-151 and item-319 share 16-bit prefix 6019. Why short hashes collide so fast.\n\nMusic: Nocturne in G minor, Op. 15 No. 3 — Olga Gurevich, CC0.\n\n#Cryptography #TechExplained #Python"
+  },
+  {
     "date": "2027-01-14",
     "time": "10:00",
     "week": "2027-W03",
@@ -1012,6 +1142,19 @@
     },
     "tiktok": "One edited file, and Docker skips the earlier step. Here is how the layer cache works.\n\nMusic: WTC Book 1: Fugue No. 3 in C-sharp major, BWV 848 — Kimiko Ishizaka, CC0.\n\n#Docker #DevOps #Containers #LearnToCode",
     "instagram": "The order of lines in a Dockerfile can decide how much work a rebuild does.\n\nMusic: WTC Book 1: Fugue No. 3 in C-sharp major, BWV 848 — Kimiko Ishizaka, CC0.\n\n#Docker #DevOps #Containers #LearnToCode"
+  },
+  {
+    "date": "2027-01-14",
+    "time": "18:00",
+    "week": "2027-W03-pm",
+    "slug": "redos-backtracking",
+    "video": "videos/redos-backtracking.mp4",
+    "youtube": {
+      "title": "One Regex Line Doubles Its Runtime Every Character",
+      "description": "Testing ^(a+)+$ against 20 to 24 \"a\" characters ending in \"!\" in Python re doubled the median runtime on every extra letter: 32.4 ms, 65.0 ms, 131.4 ms, 284.1 ms, 550.4 ms (measured on this PC).\nBecause the nested quantifiers backtrack through every partition, OWASP classifies patterns like (a+)+ as an \"Evil Regex\" that can cause ReDoS.\nFix: flatten nested repeats (^a+$ dropped to 0.26 µs at N=24), use Python 3.11+ possessive quantifiers (^(a++)+$), or use a linear-time engine.\nMusic: Gymnopédie No. 3 — Teknopazzo, CC0.\n#Shorts #Security #Regex #Python"
+    },
+    "tiktok": "Add one letter, double the wait. How nested regex quantifiers freeze a thread, measured in Python.\n\nMusic: Gymnopédie No. 3 — Teknopazzo, CC0.\n\n#Security #Python #Programming #LearnIT",
+    "instagram": "32 ms → 65 ms → 131 ms → 284 ms → 550 ms: why ^(a+)+$ doubles on every character.\n\nMusic: Gymnopédie No. 3 — Teknopazzo, CC0.\n\n#Security #Regex #TechExplained"
   },
   {
     "date": "2027-01-15",
@@ -1027,6 +1170,19 @@
     "instagram": "Own process IDs, own ports, own hostname, one shared kernel.\n\nMusic: WTC Book 1: Fugue No. 6 in D minor, BWV 851 — Kimiko Ishizaka, CC0.\n\n#Linux #Containers #Docker #LearnIT"
   },
   {
+    "date": "2027-01-15",
+    "time": "18:00",
+    "week": "2027-W03-pm",
+    "slug": "email-envelope-spoof",
+    "video": "videos/email-envelope-spoof.mp4",
+    "youtube": {
+      "title": "The Email From Header Is Just Text. Check the Envelope.",
+      "description": "An email's From header is just text inside the message body — anyone composing an email can set it to bank.example.com.\nBuilding an unsent toy .eml locally in Python shows how Return-Path (the SMTP envelope) and prepended Received headers expose a mismatched sender.\nFix: SPF authorizes envelope senders, DKIM signs the message, and DMARC aligns the visible From domain with them.\nMusic: Prelude in B minor, Op. 32 No. 10 — La Pianista, public domain.\n#Shorts #Security #Email #Python"
+    },
+    "tiktok": "Why an email's From address can lie, and how Return-Path, Received, SPF, DKIM and DMARC catch it.\n\nMusic: Prelude in B minor, Op. 32 No. 10 — La Pianista, public domain.\n\n#Security #Email #TechExplained #LearnIT",
+    "instagram": "The letter vs the envelope: reading an email's real headers without sending a single packet.\n\nMusic: Prelude in B minor, Op. 32 No. 10 — La Pianista, public domain.\n\n#Security #TechExplained #Networking"
+  },
+  {
     "date": "2027-01-16",
     "time": "10:00",
     "week": "2027-W03",
@@ -1040,6 +1196,19 @@
     "instagram": "A Pod is a small shared home for containers that need to work closely together.\n\nMusic: WTC Book 1: Fugue No. 8 in D-sharp minor, BWV 853 — Kimiko Ishizaka, CC0.\n\n#Kubernetes #DevOps #Containers #LearnIT"
   },
   {
+    "date": "2027-01-16",
+    "time": "18:00",
+    "week": "2027-W03-pm",
+    "slug": "path-traversal-resolve",
+    "video": "videos/path-traversal-resolve.mp4",
+    "youtube": {
+      "title": "Why os.path.join Lets ../ Escape Your Public Folder",
+      "description": "Joining \"../secret.txt\" onto a public folder keeps \"..\" in the string — fooling naive .startswith() checks and even unresolved Path.is_relative_to() (both return True in Python 3.14!).\nWorse, a leading slash in os.path.join drops the base directory altogether.\nFix: call .resolve() on both the base directory and the candidate path, then verify target.is_relative_to(base) before opening.\nMusic: Scenes from Childhood, Op. 15 No. 7: Träumerei — Musopen recording, public domain.\n#Shorts #Security #Python #Programming"
+    },
+    "tiktok": "Why os.path.join and unresolved Path.is_relative_to both fail on \"../secret.txt\", and the two-line fix.\n\nMusic: Scenes from Childhood, Op. 15 No. 7: Träumerei — Musopen recording, public domain.\n\n#Security #Python #Programming #LearnIT",
+    "instagram": "../secret.txt still starts with your public folder string. Resolve first, then check containment.\n\nMusic: Scenes from Childhood, Op. 15 No. 7: Träumerei — Musopen recording, public domain.\n\n#Security #Python #TechExplained"
+  },
+  {
     "date": "2027-01-17",
     "time": "10:00",
     "week": "2027-W03",
@@ -1051,6 +1220,19 @@
     },
     "tiktok": "Six requests, three servers, then one server stops. Watch round robin handle it in nginx.\n\nMusic: WTC Book 1: Fugue No. 10 in E minor, BWV 855 — Kimiko Ishizaka, CC0.\n\n#DevOps #Networking #Nginx #LearnIT",
     "instagram": "A, B, C, repeat. Simple turn-taking, plus what happens when one server stops.\n\nMusic: WTC Book 1: Fugue No. 10 in E minor, BWV 855 — Kimiko Ishizaka, CC0.\n\n#DevOps #Networking #Nginx #LearnIT"
+  },
+  {
+    "date": "2027-01-17",
+    "time": "18:00",
+    "week": "2027-W03-pm",
+    "slug": "csv-formula-neutralize",
+    "video": "videos/csv-formula-neutralize.mp4",
+    "youtube": {
+      "title": "A CSV Cell Starting With = Runs as a Spreadsheet Formula",
+      "description": "To Python's csv module, \"=1+1\" is just a 4-character string. When imported into LibreOffice 26.8.3.1 (default options), both =1+1 and quoted \"=1+1\" turned into a live formula (<f>1+1</f>, value 2).\nOWASP calls this CSV Injection (Formula Injection), triggered by leading =, +, -, @, Tab, CR, LF (and full-width variants).\nFix: prefix or disallow formula-initiating characters at export — or export native text cells, since OWASP notes Excel can strip guards when re-saving CSVs.\nMusic: Andante spianato & Grande Polonaise, Op. 22 — Olga Gurevich, CC0.\n#Shorts #Security #Python #CSV"
+    },
+    "tiktok": "A CSV cell starting with = runs as a formula even inside double quotes. Measured in Python and LibreOffice.\n\nMusic: Andante spianato & Grande Polonaise, Op. 22 — Olga Gurevich, CC0.\n\n#Security #Python #CSV #LearnIT",
+    "instagram": "pen,=1+1 in CSV becomes 2 in your spreadsheet. Why quotes don't stop it, and how to neutralize it.\n\nMusic: Andante spianato & Grande Polonaise, Op. 22 — Olga Gurevich, CC0.\n\n#Security #TechExplained #Python"
   },
   {
     "date": "2027-01-18",
