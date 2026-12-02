@@ -702,6 +702,19 @@
     "instagram": "Read a crontab line field by field, then avoid two common surprises.\n\nMusic: Goldberg Variations, BWV 988: Variatio 18 — Kimiko Ishizaka, CC0.\n\n#Linux #Cron #DevOps #LearnIT"
   },
   {
+    "date": "2027-01-04",
+    "time": "18:00",
+    "week": "2027-W02-pm",
+    "slug": "rle-compression-limit",
+    "video": "videos/rle-compression-limit.mp4",
+    "youtube": {
+      "title": "Why Repeating Bytes Shrink — and Random Bytes Grow",
+      "description": "Run-Length Encoding replaces repeats with (count, byte) pairs: 100 \"A\" bytes shrink to 2 bytes (50:1, measured in Python).\nFeed pair RLE 100 random bytes from os.urandom(100) and almost every byte becomes a run of 1 — growing to 200 bytes (198–200 across 20 trials). Even zlib grew the sample to 111 bytes.\nReal formats add an uncompressed literal mode for noise, because no lossless compressor can shrink every input.\nMusic: Scenes from Childhood, Op. 15 No. 1: Of Foreign Lands and Peoples — Musopen recording, public domain.\n#Shorts #Algorithms #Programming #Compression"
+    },
+    "tiktok": "100 \"A\" bytes shrink to 2 bytes. 100 random bytes grow to 200. Measured in Python.\n\nMusic: Scenes from Childhood, Op. 15 No. 1: Of Foreign Lands and Peoples — Musopen recording, public domain.\n\n#Algorithms #Programming #TechExplained #LearnIT",
+    "instagram": "Same algorithm, opposite inputs: why random bytes refuse to shrink.\n\nMusic: Scenes from Childhood, Op. 15 No. 1: Of Foreign Lands and Peoples — Musopen recording, public domain.\n\n#Programming #Algorithms #TechExplained"
+  },
+  {
     "date": "2027-01-05",
     "time": "10:00",
     "week": "2027-W01",
@@ -713,6 +726,19 @@
     },
     "tiktok": "One missing character can erase your file. See what >, >> and < do.\n\nMusic: Goldberg Variations, BWV 988: Variatio 22 — Kimiko Ishizaka, CC0.\n\n#Linux #Bash #CommandLine #LearnIT",
     "instagram": "Write, append, read: shell redirects with one trap to remember.\n\nMusic: Goldberg Variations, BWV 988: Variatio 22 — Kimiko Ishizaka, CC0.\n\n#Linux #Bash #CommandLine #LearnIT"
+  },
+  {
+    "date": "2027-01-05",
+    "time": "18:00",
+    "week": "2027-W02-pm",
+    "slug": "huffman-tree-codes",
+    "video": "videos/huffman-tree-codes.mp4",
+    "youtube": {
+      "title": "How Zip Gives Common Letters 1-Bit Codes",
+      "description": "Fixed 8-bit ASCII spends 56 bits on the 7-letter word \"peppers\".\nBuilding a Huffman tree from its letter counts (p:3, e:2, r:1, s:1) gives p a 1-bit code (0), e 2 bits (10), and r/s 3 bits (110, 111) — shrinking the payload to 13 bits (measured in Python).\nReal compressors like DEFLATE pair Huffman coding with back-references and store the code table alongside the bits.\nMusic: Scenes from Childhood, Op. 15 No. 2: A Curious Story — Musopen recording, public domain.\n#Shorts #Algorithms #Programming #Compression"
+    },
+    "tiktok": "Why pay 8 bits for every letter? Huffman coding shrinks \"peppers\" from 56 bits to 13.\n\nMusic: Scenes from Childhood, Op. 15 No. 2: A Curious Story — Musopen recording, public domain.\n\n#Algorithms #Programming #TechExplained #LearnIT",
+    "instagram": "Common letters get 1 bit. Rare ones wait. Inside Huffman coding on one 7-letter word.\n\nMusic: Scenes from Childhood, Op. 15 No. 2: A Curious Story — Musopen recording, public domain.\n\n#Programming #Algorithms #TechExplained"
   },
   {
     "date": "2027-01-06",
@@ -728,6 +754,19 @@
     "instagram": "awk basics on a four-line example log.\n\nMusic: Goldberg Variations, BWV 988: Variatio 24 — Kimiko Ishizaka, CC0.\n\n#Linux #Awk #CommandLine #LearnToCode"
   },
   {
+    "date": "2027-01-06",
+    "time": "18:00",
+    "week": "2027-W02-pm",
+    "slug": "lz77-backreferences",
+    "video": "videos/lz77-backreferences.mp4",
+    "youtube": {
+      "title": "How Zip Points Backwards Instead of Repeating",
+      "description": "Instead of storing repeated words again, LZ77 replaces them with (distance, length) back-references.\nOn \"banana bandana\" (14 bytes), a minimum-match-3 encoder emits 5 literals and 3 copies — 8 tokens total, including an overlapping copy of \"ana\" from just 2 bytes back.\nDEFLATE (used in zip, gzip, and PNG) pairs those 3..258-byte matches (up to 32,768 bytes back) with Huffman coding.\nMusic: Scenes from Childhood, Op. 15 No. 4: Pleading Child — Musopen recording, public domain.\n#Shorts #Algorithms #Programming #Compression"
+    },
+    "tiktok": "How zip shrinks repeated text: turn 14 characters of \"banana bandana\" into 8 tokens with backward pointers.\n\nMusic: Scenes from Childhood, Op. 15 No. 4: Pleading Child — Musopen recording, public domain.\n\n#Algorithms #Programming #TechExplained #LearnIT",
+    "instagram": "Copy, don't rewrite: how LZ77 back-references power zip, gzip, and PNG.\n\nMusic: Scenes from Childhood, Op. 15 No. 4: Pleading Child — Musopen recording, public domain.\n\n#Programming #Algorithms #TechExplained"
+  },
+  {
     "date": "2027-01-07",
     "time": "10:00",
     "week": "2027-W02",
@@ -739,6 +778,19 @@
     },
     "tiktok": "Eight files, how many connections? See what HTTP/2 changes, and the one problem TCP still has.\n\nMusic: WTC Book 1: Fugue No. 1 in C major, BWV 846 — Kimiko Ishizaka, CC0.\n\n#WebDevelopment #HTTP2 #Networking #LearnIT",
     "instagram": "HTTP/1.1 browsers use several connections. HTTP/2 can mix many requests on one.\n\nMusic: WTC Book 1: Fugue No. 1 in C major, BWV 846 — Kimiko Ishizaka, CC0.\n\n#WebDevelopment #HTTP2 #Networking #LearnIT"
+  },
+  {
+    "date": "2027-01-07",
+    "time": "18:00",
+    "week": "2027-W02-pm",
+    "slug": "zip-bomb-ratio",
+    "video": "videos/zip-bomb-ratio.mp4",
+    "youtube": {
+      "title": "How 7.6 KB on Disk Promises 1 GB Inside",
+      "description": "DEFLATE alone caps out near a 1032:1 ratio on zeros. Nesting identical small archives multiplies that ratio exponentially.\nIn our harmless toy example (built with Python zipfile and never recursively extracted), 5 layers of 10 copies turn 100,000 zero bytes into a 7,632-byte archive promising 1,000,000,000 bytes (131,027:1) — while top-level headers show only 55,720 B.\nFix: limit recursion depth, stream entries via ZipFile.open(), and enforce a strict total uncompressed byte budget.\nMusic: Nocturne in G minor, Op. 15 No. 3 — Olga Gurevich, CC0.\n#Shorts #Security #Python #Compression"
+    },
+    "tiktok": "Under 8 KB on disk, 1 gigabyte promised inside. How nested zip ratios work — and how to stop them safely.\n\nMusic: Nocturne in G minor, Op. 15 No. 3 — Olga Gurevich, CC0.\n\n#Security #Python #TechExplained #LearnIT",
+    "instagram": "7,632 bytes on disk → 1,000,000,000 bytes promised. Inside a harmless toy archive and the streaming fix.\n\nMusic: Nocturne in G minor, Op. 15 No. 3 — Olga Gurevich, CC0.\n\n#Security #Programming #TechExplained"
   },
   {
     "date": "2027-01-08",
@@ -754,6 +806,19 @@
     "instagram": "Upgrade, 101, then messages in both directions. This is the classic WebSocket handshake.\n\nMusic: WTC Book 1: Fugue No. 2 in C minor, BWV 847 — Kimiko Ishizaka, CC0.\n\n#WebSockets #WebDevelopment #Networking #LearnToCode"
   },
   {
+    "date": "2027-01-08",
+    "time": "18:00",
+    "week": "2027-W02-pm",
+    "slug": "png-chunk-crc",
+    "video": "videos/png-chunk-crc.mp4",
+    "youtube": {
+      "title": "Flip 1 Bit in a PNG: The Checksum Catches It",
+      "description": "Every PNG starts with an 8-byte signature (89 50 4E 47 0D 0A 1A 0A) followed by self-contained chunks: Length, Type, Data, and a 4-byte CRC-32.\nIn a minimal 4×4 grayscale PNG built in Python (86 bytes total: IHDR 13 B, IDAT 29 B, IEND 0 B), flipping 1 bit in IHDR width (04 → 05) breaks the CRC (8c9ac1a2 vs 6358aa9c) — and both ImageMagick and Pillow reject the file.\nNote: PNG CRCs cover chunk type + data, not the length field.\nMusic: Scenes from Childhood, Op. 15 No. 7: Dreaming — Musopen recording, public domain.\n#Shorts #Fundamentals #Python #FileFormats"
+    },
+    "tiktok": "A PNG is a stack of labelled boxes — and changing one bit breaks the checksum. Built from scratch in 86 bytes.\n\nMusic: Scenes from Childhood, Op. 15 No. 7: Dreaming — Musopen recording, public domain.\n\n#Programming #Python #TechExplained #LearnIT",
+    "instagram": "Inside an 86-byte PNG: signature, IHDR, IDAT, IEND — and what happens when 1 bit flips.\n\nMusic: Scenes from Childhood, Op. 15 No. 7: Dreaming — Musopen recording, public domain.\n\n#Programming #Fundamentals #TechExplained"
+  },
+  {
     "date": "2027-01-09",
     "time": "10:00",
     "week": "2027-W02",
@@ -767,6 +832,19 @@
     "instagram": "Fresh, stale, 304 or new: how a browser decides what to do with a saved file.\n\nMusic: WTC Book 1: Fugue No. 5 in D major, BWV 850 — Kimiko Ishizaka, CC0.\n\n#WebDevelopment #HTTP #Caching #LearnToCode"
   },
   {
+    "date": "2027-01-09",
+    "time": "18:00",
+    "week": "2027-W02-pm",
+    "slug": "csv-split-trap",
+    "video": "videos/csv-split-trap.mp4",
+    "youtube": {
+      "title": "Why line.split(\",\") Breaks Your CSV on Row 1",
+      "description": "A 65-byte, 3-record CSV with \"Paris, France\" and a multiline quoted note spans 4 physical lines.\nNaive line.split(\",\") splits row 1 into 4 broken pieces with stray quotes, and splitlines() cuts row 2 into two malformed rows of 3 pieces and 1 piece.\nRFC 4180 explicitly permits commas and line breaks inside double-quoted fields. Fix: use Python's csv.reader (or a real CSV parser), never string splitting.\nMusic: Scenes from Childhood, Op. 15 No. 8: At the Fireside — Musopen recording, public domain.\n#Shorts #Python #Coding #CSV"
+    },
+    "tiktok": "Never parse CSV with line.split(\",\"). One comma and one newline inside quotes break every row count.\n\nMusic: Scenes from Childhood, Op. 15 No. 8: At the Fireside — Musopen recording, public domain.\n\n#Python #Coding #TechExplained #LearnIT",
+    "instagram": "3 records, 4 lines, 4 broken pieces: why string.split is never a CSV parser.\n\nMusic: Scenes from Childhood, Op. 15 No. 8: At the Fireside — Musopen recording, public domain.\n\n#Python #Coding #TechExplained"
+  },
+  {
     "date": "2027-01-10",
     "time": "10:00",
     "week": "2027-W02",
@@ -778,6 +856,19 @@
     },
     "tiktok": "Your API got the request, but JavaScript cannot read the answer. That can be CORS.\n\nMusic: WTC Book 1: Fugue No. 9 in E major, BWV 854 — Kimiko Ishizaka, CC0.\n\n#WebDevelopment #CORS #JavaScript #LearnToCode",
     "instagram": "Origins, the allow header and the OPTIONS preflight: CORS in one example.\n\nMusic: WTC Book 1: Fugue No. 9 in E major, BWV 854 — Kimiko Ishizaka, CC0.\n\n#WebDevelopment #CORS #JavaScript #LearnToCode"
+  },
+  {
+    "date": "2027-01-10",
+    "time": "18:00",
+    "week": "2027-W02-pm",
+    "slug": "mojibake-double-utf8",
+    "video": "videos/mojibake-double-utf8.mp4",
+    "youtube": {
+      "title": "Why \"café\" Turns Into \"cafÃ©\" — and How to Fix It",
+      "description": "In UTF-8, \"café\" (4 chars) takes 5 bytes: 63 61 66 C3 A9. Read those bytes as Latin-1 and you get \"cafÃ©\" (5 chars).\nRe-encode that mistake as UTF-8 (63 61 66 C3 83 C2 A9) and decode as Windows-1252 and you get \"cafÃƒÂ©\" (7 chars).\nYou can reverse each layer in Python by encoding back to the misread encoding and decoding as UTF-8 — or prevent it by declaring UTF-8 everywhere.\nMusic: Scenes from Childhood, Op. 15 No. 12: Child Falling Asleep — Musopen recording, public domain.\n#Shorts #Unicode #Python #Programming"
+    },
+    "tiktok": "Why \"café\" turns into \"cafÃ©\" — and how to reverse double-encoded mojibake in two lines of Python.\n\nMusic: Scenes from Childhood, Op. 15 No. 12: Child Falling Asleep — Musopen recording, public domain.\n\n#Unicode #Python #TechExplained #LearnIT",
+    "instagram": "4 chars → 5 bytes → 7 broken characters: decoding UTF-8 wrong twice, and walking backwards to repair it.\n\nMusic: Scenes from Childhood, Op. 15 No. 12: Child Falling Asleep — Musopen recording, public domain.\n\n#Unicode #Programming #TechExplained"
   },
   {
     "date": "2027-01-11",
