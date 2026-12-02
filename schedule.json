@@ -520,6 +520,19 @@
     "instagram": "Four digits, then two, then two, with hyphens between. This regex checks the shape. Use date parsing to validate the calendar date.\n\nMusic: Prelude in G minor, BWV 861 — Kimiko Ishizaka, CC0.\n\n#Regex #Python #TechExplained"
   },
   {
+    "date": "2026-12-21",
+    "time": "18:00",
+    "week": "2026-W52-pm",
+    "slug": "dst-missing-hour",
+    "video": "videos/dst-missing-hour.mp4",
+    "youtube": {
+      "title": "In March, 02:30 Does Not Exist. Watch a Job Miss Its Run.",
+      "description": "On the last Sunday of March, Europe/Budapest jumps from 02:00 straight to 03:00. Local 02:00 to 02:59 does not exist that day.\nA toy daily job scheduled at 02:30 ran six of seven days that week; that Sunday it never ran. Measured with Python and tzdata 2026f, not invented.\nFix: never schedule a wall time inside the jump; search for the next real minute instead.\nMusic: Goldberg Variations, BWV 988: Variatio 13 a 2 Clav. — Kimiko Ishizaka, CC0.\n#Shorts #Python #Programming #TimeZones"
+    },
+    "tiktok": "A minute that does not exist: our 02:30 job skipped a whole day. Measured, not invented.\n\nMusic: Goldberg Variations, BWV 988: Variatio 13 a 2 Clav. — Kimiko Ishizaka, CC0.\n\n#Python #Programming #TechExplained #LearnIT",
+    "instagram": "01:59, then 03:00: the missing hour of spring, measured on our own PC.\n\nMusic: Goldberg Variations, BWV 988: Variatio 13 a 2 Clav. — Kimiko Ishizaka, CC0.\n\n#Python #TimeZones #TechExplained"
+  },
+  {
     "date": "2026-12-22",
     "time": "10:00",
     "week": "2026-W51",
@@ -531,6 +544,19 @@
     },
     "tiktok": "One commit later, main points somewhere new. Watch the Git ref follow the new commit.\n\nMusic: Prelude in A-flat major, BWV 862 — Kimiko Ishizaka, CC0.\n\n#Git #VersionControl #TechExplained",
     "instagram": "A branch is a movable pointer. In this loose-ref example, the main file stores the real ID of the commit at the tip.\n\nMusic: Prelude in A-flat major, BWV 862 — Kimiko Ishizaka, CC0.\n\n#Git #VersionControl #TechExplained"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "18:00",
+    "week": "2026-W52-pm",
+    "slug": "zone-vs-offset",
+    "video": "videos/zone-vs-offset.mp4",
+    "youtube": {
+      "title": "+01:00 Is Not a Zone. Budapest Moves Twice a Year.",
+      "description": "Europe/Budapest is +01:00 in January and +02:00 in July. The offset is the zone's answer for one date, not the rulebook.\nFreezing +01:00 onto a July date lands one hour off (measured: 1:00:00 apart).\nFix: store the zone name, or store the instant and attach the zone at the edges.\nMusic: Goldberg Variations, BWV 988: Variatio 21 Canone alla Settima — Kimiko Ishizaka, CC0.\n#Shorts #Programming #Python #TimeZones"
+    },
+    "tiktok": "+01:00 is an answer, not a rule. Freeze it and your calendar drifts an hour.\n\nMusic: Goldberg Variations, BWV 988: Variatio 21 Canone alla Settima — Kimiko Ishizaka, CC0.\n\n#Programming #TechExplained #LearnIT #TimeZones",
+    "instagram": "Same city, two offsets: why a fixed +01:00 is not Europe/Budapest.\n\nMusic: Goldberg Variations, BWV 988: Variatio 21 Canone alla Settima — Kimiko Ishizaka, CC0.\n\n#Programming #TimeZones #TechExplained"
   },
   {
     "date": "2026-12-23",
@@ -546,6 +572,19 @@
     "instagram": "From 41 to F0 9F 98 80, see how four Unicode code points become bytes in UTF-8.\n\nMusic: Prelude in G-sharp minor, BWV 863 — Kimiko Ishizaka, CC0.\n\n#Unicode #UTF8 #TechExplained"
   },
   {
+    "date": "2026-12-23",
+    "time": "18:00",
+    "week": "2026-W52-pm",
+    "slug": "store-utc-send-local",
+    "video": "videos/store-utc-send-local.mp4",
+    "youtube": {
+      "title": "Store One Clock: Why Your Meeting Moved an Hour",
+      "description": "One meeting stored as unix seconds renders 18:00 in Budapest and 12:00 in New York — both correct.\nThe same meeting stored as a wall time with a frozen winter offset renders an hour late in both cities after the March switch.\nRFC 5545 calls a bare wall time \"floating\" — not bound to any time zone. Store the instant; translate at the edges.\nMusic: Well-Tempered Clavier, Book 1: Prelude No. 9 in E major, BWV 854 — Kimiko Ishizaka, CC0.\n#Shorts #Programming #Python #TimeZones"
+    },
+    "tiktok": "The meeting that moved an hour by itself: the clock you store is the bug. Measured on two cities.\n\nMusic: Well-Tempered Clavier, Book 1: Prelude No. 9 in E major, BWV 854 — Kimiko Ishizaka, CC0.\n\n#Programming #TechExplained #LearnIT",
+    "instagram": "Seconds vs words: the same meeting, stored two ways, rendered two hours apart.\n\nMusic: Well-Tempered Clavier, Book 1: Prelude No. 9 in E major, BWV 854 — Kimiko Ishizaka, CC0.\n\n#Programming #TimeZones #TechExplained"
+  },
+  {
     "date": "2026-12-24",
     "time": "10:00",
     "week": "2026-W52",
@@ -557,6 +596,19 @@
     },
     "tiktok": "Only 0 and 1! Here is how binary place values work: 1, 2, 4, 8 and why 8 bits give 256 values.\n\nMusic: Prelude in B-flat major, BWV 866 — Kimiko Ishizaka, CC0.\n\n#Binary #ComputerScience #Coding #TechExplained",
     "instagram": "How do computers count using only 0 and 1? Each bit position doubles in value: 1, 2, 4, 8.\n\nMusic: Prelude in B-flat major, BWV 866 — Kimiko Ishizaka, CC0.\n\n#Binary #ComputerScience #Coding #TechExplained"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "18:00",
+    "week": "2026-W52-pm",
+    "slug": "float-absorption",
+    "video": "videos/float-absorption.mp4",
+    "youtube": {
+      "title": "Add 1 to This Huge Number. Nothing Happens.",
+      "description": "9007199254740992.0 plus 1 stays 9007199254740992.0 — a thousand additions in a row, measured, and the float never moves.\nAbove 2^53, binary64 floats step by 2, so odd integers no longer exist; ECMA-262 shows both 9007199254740992 and 9007199254740993 evaluating to the same Number value.\nFix: count in integers and keep big IDs away from floats.\nMusic: Goldberg Variations, BWV 988: Variatio 27 a 2 Clav. Canone alla Nona — Kimiko Ishizaka, CC0.\n#Shorts #Python #Programming #FloatingPoint"
+    },
+    "tiktok": "The counter that cannot count: 1000 additions and this float never moves. Why it has to.\n\nMusic: Goldberg Variations, BWV 988: Variatio 27 a 2 Clav. Canone alla Nona — Kimiko Ishizaka, CC0.\n\n#Python #Programming #LearnIT #TechExplained",
+    "instagram": "Plus one, plus one, plus one… the float that never notices. Measured.\n\nMusic: Goldberg Variations, BWV 988: Variatio 27 a 2 Clav. Canone alla Nona — Kimiko Ishizaka, CC0.\n\n#Programming #FloatingPoint #TechExplained"
   },
   {
     "date": "2026-12-25",
@@ -572,6 +624,19 @@
     "instagram": "How do hex colors work? #7C3AED packs three byte values into base 16: rgb(124, 58, 237).\n\nMusic: Prelude in A minor, BWV 865 — Kimiko Ishizaka, CC0.\n\n#CSS #WebDevelopment #Design #TechExplained"
   },
   {
+    "date": "2026-12-25",
+    "time": "18:00",
+    "week": "2026-W52-pm",
+    "slug": "money-in-cents",
+    "video": "videos/money-in-cents.mp4",
+    "youtube": {
+      "title": "1.10 + 2.20 Is Not 3.30. Money Wants Integer Cents.",
+      "description": "A plain float receipt: 1.1 + 2.2 prints 3.3000000000000003 (measured in Python 3.14).\nThe same arithmetic in integer cents is exact: 110 + 220 = 330, formatted to 3.30 only for display.\nAdding 0.01 a hundred times in a loop lands on 1.0000000000000007. Store cents as integers.\nMusic: Goldberg Variations, BWV 988: Variatio 16 a 1 Clav. Ouverture — Kimiko Ishizaka, CC0.\n#Shorts #Python #Programming #SoftwareEngineering"
+    },
+    "tiktok": "Your receipt has a decimal tail: 1.10 + 2.20 in a float, measured. The cents fix is two lines.\n\nMusic: Goldberg Variations, BWV 988: Variatio 16 a 1 Clav. Ouverture — Kimiko Ishizaka, CC0.\n\n#Python #Programming #LearnIT #TechExplained",
+    "instagram": "Money in floats grows a tail. Money in cents stays exact. Measured on both.\n\nMusic: Goldberg Variations, BWV 988: Variatio 16 a 1 Clav. Ouverture — Kimiko Ishizaka, CC0.\n\n#Programming #Python #TechExplained"
+  },
+  {
     "date": "2026-12-26",
     "time": "10:00",
     "week": "2026-W52",
@@ -585,6 +650,19 @@
     "instagram": "To get −5 in eight-bit two’s complement, flip the bits of +5 and add 1.\n\nMusic: Prelude in A major, BWV 864 — Kimiko Ishizaka, CC0.\n\n#ComputerScience #Binary #Coding #TechExplained"
   },
   {
+    "date": "2026-12-26",
+    "time": "18:00",
+    "week": "2026-W52-pm",
+    "slug": "nfc-nfd-compare",
+    "video": "videos/nfc-nfd-compare.mp4",
+    "youtube": {
+      "title": "Two cafés That Look the Same but Don't Match",
+      "description": "The word café can be stored two ways: é as one code point (NFC, length 4) or e plus a combining accent (NFD, length 5).\nPython compares code points, so the two forms are not equal — and a dict can hold both as keys (measured).\nUnicode calls them canonically equivalent. Fix: unicodedata.normalize on both sides before comparing.\nMusic: Goldberg Variations, BWV 988: Variatio 30 a 1 Clav. Quodlibet — Kimiko Ishizaka, CC0.\n#Shorts #Python #Programming #Unicode"
+    },
+    "tiktok": "Two identical cafés that your code calls different. One line fixes it.\n\nMusic: Goldberg Variations, BWV 988: Variatio 30 a 1 Clav. Quodlibet — Kimiko Ishizaka, CC0.\n\n#Python #Programming #Unicode #LearnIT",
+    "instagram": "Same look, different code points: why café can fail an equality test.\n\nMusic: Goldberg Variations, BWV 988: Variatio 30 a 1 Clav. Quodlibet — Kimiko Ishizaka, CC0.\n\n#Python #Unicode #TechExplained"
+  },
+  {
     "date": "2026-12-27",
     "time": "10:00",
     "week": "2026-W52",
@@ -596,6 +674,19 @@
     },
     "tiktok": "Signed 32-bit Unix time has a limit. Timestamp 2147483647 is 2038-01-19 03:14:07 UTC.\n\nMusic: Nocturne in F minor, Op. 55 no. 1 — Luke Faulkner, CC0.\n\n#Linux #Programming #ComputerScience #TechExplained",
     "instagram": "Unix time counts seconds from the 1970 epoch. On 19 Jan 2038, the timestamp stops fitting in a signed 32-bit integer.\n\nMusic: Nocturne in F minor, Op. 55 no. 1 — Luke Faulkner, CC0.\n\n#Linux #Programming #ComputerScience #TechExplained"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "18:00",
+    "week": "2026-W52-pm",
+    "slug": "shared-counter-race",
+    "video": "videos/shared-counter-race.mp4",
+    "youtube": {
+      "title": "Two Threads, One Counter: Where Did the Additions Go?",
+      "description": "Two Python threads each add 500,000 times to one shared balance. Expected 1,000,000; the measured run landed on 688,471 — 311,529 additions vanished.\nOne increment is read, add, write: separate steps, and threads can switch between them. Ten of ten measured runs came up short.\nThe fix: a threading.Lock around every read-modify-write. Ten locked runs: exactly 1,000,000 each.\nMusic: Goldberg Variations, BWV 988: Variatio 1 a 1 Clav. — Kimiko Ishizaka, CC0.\n#Shorts #Python #Programming #Concurrency"
+    },
+    "tiktok": "Two threads, one counter, and 311,529 additions that never happened. The lock brings them all back.\n\nMusic: Goldberg Variations, BWV 988: Variatio 1 a 1 Clav. — Kimiko Ishizaka, CC0.\n\n#Python #Programming #Concurrency #LearnIT",
+    "instagram": "The counter that loses its own additions: a measured race, and the two-line fix.\n\nMusic: Goldberg Variations, BWV 988: Variatio 1 a 1 Clav. — Kimiko Ishizaka, CC0.\n\n#Python #Concurrency #TechExplained"
   },
   {
     "date": "2026-12-28",
