@@ -1066,6 +1066,19 @@
     "instagram": "Merge joins two lines of history. Rebase replays one on top of the other.\n\nMusic: WTC Book 1: Fugue No. 13 in F-sharp major, BWV 858 — Kimiko Ishizaka, CC0.\n\n#Git #VersionControl #Programming #LearnToCode"
   },
   {
+    "date": "2027-01-18",
+    "time": "18:00",
+    "week": "2027-W04-pm",
+    "slug": "compiler-dead-code",
+    "video": "videos/compiler-dead-code.mp4",
+    "youtube": {
+      "title": "I Wrote a 100M Loop in C. At -O2, GCC Deleted It.",
+      "description": "A C loop that sums 1 to 100,000,000 and ignores the result compiles to 27 instructions across sum_to and main at -O0 (86.5 ms median on this PC).\nCompile the same file with gcc -O2 and dead code elimination removes sum_to completely, leaving 6 instructions in main (0.6 ms median).\nEven if you print the sum, constant inputs let GCC fold the 5,000,000,050,000,000 result at compile time — a classic trap when writing microbenchmarks.\nMusic: Prelude in B minor, Op. 28 No. 6 — Musopen recording, CC0.\n#Shorts #C #Compilers #Programming"
+    },
+    "tiktok": "I wrote a 100-million loop in C. At -O2, GCC deleted the whole function from the binary.\n\nMusic: Prelude in B minor, Op. 28 No. 6 — Musopen recording, CC0.\n\n#C #Compilers #Programming #LearnIT",
+    "instagram": "27 instructions at -O0. 6 instructions at -O2. How GCC dead code elimination erases unused work.\n\nMusic: Prelude in B minor, Op. 28 No. 6 — Musopen recording, CC0.\n\n#Programming #Compilers #TechExplained"
+  },
+  {
     "date": "2027-01-19",
     "time": "10:00",
     "week": "2027-W03",
@@ -1077,6 +1090,19 @@
     },
     "tiktok": "Follow one git push through build, test and deploy, and see where a failed test stops it.\n\nMusic: WTC Book 1: Fugue No. 17 in A-flat major, BWV 862 — Kimiko Ishizaka, CC0.\n\n#DevOps #CICD #Programming #LearnToCode",
     "instagram": "Build, test, deploy: an example pipeline from push to rollout.\n\nMusic: WTC Book 1: Fugue No. 17 in A-flat major, BWV 862 — Kimiko Ishizaka, CC0.\n\n#DevOps #CICD #Programming #LearnToCode"
+  },
+  {
+    "date": "2027-01-19",
+    "time": "18:00",
+    "week": "2027-W04-pm",
+    "slug": "elf-symbol-table",
+    "video": "videos/elf-symbol-table.mp4",
+    "youtube": {
+      "title": "Compiling Leaves Blanks in Your Binary. The Linker Fills Them.",
+      "description": "Running gcc -c compiles C source into an object (.o) file without linking — leaving unresolved calls as literal zero bytes (e8 00 00 00 00) marked by ELF relocation entries.\nInspecting app_main.o with nm shows U (undefined) for add_one and printf, and T (text/code) for main.\nLinking app_main.o with util.o resolves add_one to T 0x1166 and patches the call offset (e8 1f 00 00 00), while dynamically linked libc symbols like printf@GLIBC_2.2.5 wait for the runtime loader.\nMusic: Prelude in A major, Op. 28 No. 7 — Musopen recording, CC0.\n#Shorts #C #Linux #Programming"
+    },
+    "tiktok": "Compiling a C file leaves literal zero bytes where calls belong. Watch nm and objdump catch the linker filling them in.\n\nMusic: Prelude in A major, Op. 28 No. 7 — Musopen recording, CC0.\n\n#C #Linux #Compilers #LearnIT",
+    "instagram": "U means undefined. T means code. Inside ELF object files and how the linker patches call offsets.\n\nMusic: Prelude in A major, Op. 28 No. 7 — Musopen recording, CC0.\n\n#Programming #Linux #TechExplained"
   },
   {
     "date": "2027-01-20",
@@ -1092,6 +1118,19 @@
     "instagram": "Shared memory or separate memory: the key difference between threads and processes.\n\nMusic: WTC Book 1: Fugue No. 23 in B major, BWV 868 — Kimiko Ishizaka, CC0.\n\n#Programming #OperatingSystems #Linux #LearnToCode"
   },
   {
+    "date": "2027-01-20",
+    "time": "18:00",
+    "week": "2027-W04-pm",
+    "slug": "stack-vs-heap-address",
+    "video": "videos/stack-vs-heap-address.mp4",
+    "youtube": {
+      "title": "Two C Variables, 46 Trillion Bytes Apart in Memory",
+      "description": "Declare a local int and call malloc(64) inside the same C function, and on Linux x86-64 their addresses sit tens of terabytes apart.\nOn this PC under setarch -R, &local_id landed at 0x7fffffffcd34 inside [stack] while heap_buf landed at 0x55555555a020 inside [heap] — a 46,912,496,086,292-byte gap across virtual address space.\nStack frames are automatic and vanish on return; heap allocations survive until free().\nMusic: Prelude in E major, Op. 28 No. 9 — Musopen recording, CC0.\n#Shorts #C #Memory #Linux"
+    },
+    "tiktok": "Two variables in the same C function — 46.9 trillion bytes apart in virtual memory. Measured on Linux x86-64.\n\nMusic: Prelude in E major, Op. 28 No. 9 — Musopen recording, CC0.\n\n#C #Programming #Linux #LearnIT",
+    "instagram": "0x7fffffffcd34 vs 0x55555555a020: why one C function puts two variables 46.9 trillion bytes apart.\n\nMusic: Prelude in E major, Op. 28 No. 9 — Musopen recording, CC0.\n\n#Programming #C #TechExplained"
+  },
+  {
     "date": "2027-01-21",
     "time": "10:00",
     "week": "2027-W04",
@@ -1103,6 +1142,19 @@
     },
     "tiktok": "Nine bytes make a CPU put 5 in a register, add 3 and return. Here is how it reads them.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 1 — Kimiko Ishizaka, CC0.\n\n#Computers #CPU #Programming #LearnIT",
     "instagram": "Machine code, one instruction at a time: fetch, decode, execute.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 1 — Kimiko Ishizaka, CC0.\n\n#Computers #CPU #Programming #LearnIT"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "18:00",
+    "week": "2027-W04-pm",
+    "slug": "python-refcount-cycle",
+    "video": "videos/python-refcount-cycle.mp4",
+    "youtube": {
+      "title": "Why Python's Reference Counter Can't Delete Two Objects",
+      "description": "In CPython, reference counting deletes an unreferenced object as soon as its count hits zero: del x triggers __del__(solo) right away.\nPoint two objects at each other (a.other = b; b.other = a), then run del a, del b, and their counts stop at 1 — neither is reachable, yet neither is freed.\nCalling gc.collect() runs CPython's cyclic garbage collector, which detects the unreachable island and frees both (returning 2 on Python 3.14.10). Note: exact refcount numbers vary across Python versions.\nMusic: Prelude in F-sharp major, Op. 28 No. 13 — Musopen recording, CC0.\n#Shorts #Python #Programming #Memory"
+    },
+    "tiktok": "Reference counting deletes Python objects fast — until two objects point at each other. Here is how gc.collect() rescues them.\n\nMusic: Prelude in F-sharp major, Op. 28 No. 13 — Musopen recording, CC0.\n\n#Python #Programming #TechExplained #LearnIT",
+    "instagram": "del a, del b — and both objects stay alive? Inside CPython's reference counter and cyclic garbage collector.\n\nMusic: Prelude in F-sharp major, Op. 28 No. 13 — Musopen recording, CC0.\n\n#Python #Coding #TechExplained"
   },
   {
     "date": "2027-01-22",
@@ -1118,6 +1170,19 @@
     "instagram": "L1, L2, L3 and RAM: why data that sits close together is often faster to read.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 4 — Kimiko Ishizaka, CC0.\n\n#Computers #CPU #Performance #LearnIT"
   },
   {
+    "date": "2027-01-22",
+    "time": "18:00",
+    "week": "2027-W04-pm",
+    "slug": "c-struct-padding",
+    "video": "videos/c-struct-padding.mp4",
+    "youtube": {
+      "title": "Why 1 + 8 + 1 Bytes Takes 24 Bytes in C",
+      "description": "A C struct with (char, long, char) holds 10 bytes of fields — yet sizeof returns 24 bytes on Linux x86-64 (LP64).\nBecause an 8-byte long requires 8-byte alignment, GCC inserts 7 padding bytes after the first char and 7 tail-padding bytes after the second char so the total size is a multiple of 8.\nReorder the same fields to (long, char, char) and sizeof drops to 16 bytes — saving 8 bytes (33%) per element.\nMusic: Prelude in D-flat major, Op. 28 No. 15 — Musopen recording, CC0.\n#Shorts #C #Memory #Programming"
+    },
+    "tiktok": "1 + 8 + 1 = 24 bytes in C? How struct alignment padding works — and the one-line reorder that shrinks it to 16.\n\nMusic: Prelude in D-flat major, Op. 28 No. 15 — Musopen recording, CC0.\n\n#C #Programming #TechExplained #LearnIT",
+    "instagram": "Same 3 fields: 24 bytes vs 16 bytes. Inside C struct padding and alignment on 64-bit Linux.\n\nMusic: Prelude in D-flat major, Op. 28 No. 15 — Musopen recording, CC0.\n\n#Programming #C #TechExplained"
+  },
+  {
     "date": "2027-01-23",
     "time": "10:00",
     "week": "2027-W04",
@@ -1131,6 +1196,19 @@
     "instagram": "Virtual pages, physical frames, the TLB and a page fault in under a minute.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 6 (Canone alla Seconda) — Kimiko Ishizaka, CC0.\n\n#Linux #OperatingSystems #Computers #LearnIT"
   },
   {
+    "date": "2027-01-23",
+    "time": "18:00",
+    "week": "2027-W04-pm",
+    "slug": "latency-memory-vs-disk",
+    "video": "videos/latency-memory-vs-disk.mp4",
+    "youtube": {
+      "title": "RAM vs File Cache vs Loopback vs Disk: Measured in C",
+      "description": "What does crossing each boundary in a Linux program actually cost? We benchmarked four operations in C using CLOCK_MONOTONIC_RAW on one Linux x86-64 PC (medians over 2,001 runs; 31 runs for fsync):\n- 4 KiB RAM memcpy: 60 ns (~1x)\n- 4 KiB page-cache pread: 731 ns (~12x, syscall + kernel copy from RAM cache)\n- 127.0.0.1 TCP loopback RTT (TCP_NODELAY): 17,072 ns (~17.1 us, ~285x)\n- 4 KiB pwrite + fsync to NVMe: 992,191 ns (~0.99 ms, ~16,537x)\nAll numbers are medians on this PC; keep hot paths in memory and batch fsync calls.\nMusic: Prelude in A-flat major, Op. 28 No. 17 — Musopen recording, CC0.\n#Shorts #Linux #Performance #Systems"
+    },
+    "tiktok": "60 nanoseconds in RAM vs 992 microseconds to flush to NVMe. Four system boundaries measured in C on one Linux PC.\n\nMusic: Prelude in A-flat major, Op. 28 No. 17 — Musopen recording, CC0.\n\n#Linux #Programming #Performance #LearnIT",
+    "instagram": "RAM (60 ns), page cache (731 ns), localhost (17.1 µs), fsync (992 µs) — measured in C on one PC.\n\nMusic: Prelude in A-flat major, Op. 28 No. 17 — Musopen recording, CC0.\n\n#Programming #Linux #TechExplained"
+  },
+  {
     "date": "2027-01-24",
     "time": "10:00",
     "week": "2027-W04",
@@ -1142,6 +1220,19 @@
     },
     "tiktok": "Sorting the data made one test loop about 5 times faster. The reason: branch prediction. The catch is at the end.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 11 — Kimiko Ishizaka, CC0.\n\n#CPU #Programming #Performance #LearnToCode",
     "instagram": "Right guess: keep going. Wrong guess: throw work away.\n\nMusic: Open Goldberg Variations, BWV 988: Variatio 11 — Kimiko Ishizaka, CC0.\n\n#CPU #Programming #Performance #LearnToCode"
+  },
+  {
+    "date": "2027-01-24",
+    "time": "18:00",
+    "week": "2027-W04-pm",
+    "slug": "aslr-address-shuffle",
+    "video": "videos/aslr-address-shuffle.mp4",
+    "youtube": {
+      "title": "Run the Exact Same Binary Twice. Your Addresses Move.",
+      "description": "Run the exact same compiled C binary twice on Linux and its stack, heap, and code addresses change every single time.\nThat is ASLR (Address Space Layout Randomization), enabled by default with /proc/sys/kernel/randomize_va_space = 2.\nTo debug with stable addresses, setarch -R disables randomization for one child process without root (tested on this Linux PC) — printing identical addresses across three runs. ASLR needs PIE binaries and is one defense layer alongside bounds checks and NX.\nMusic: Prelude in B-flat major, Op. 28 No. 21 — Musopen recording, CC0.\n#Shorts #Security #Linux #Programming"
+    },
+    "tiktok": "Run the same C binary twice on Linux and every memory address moves. Inside ASLR and setarch -R.\n\nMusic: Prelude in B-flat major, Op. 28 No. 21 — Musopen recording, CC0.\n\n#Security #Linux #C #LearnIT",
+    "instagram": "Same binary, different addresses every run: how Linux ASLR works (and how setarch -R freezes it for debugging).\n\nMusic: Prelude in B-flat major, Op. 28 No. 21 — Musopen recording, CC0.\n\n#Security #Linux #TechExplained"
   },
   {
     "date": "2027-01-25",
