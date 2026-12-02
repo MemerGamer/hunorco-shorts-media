@@ -1678,6 +1678,19 @@
   },
   {
     "date": "2027-02-04",
+    "time": "10:00",
+    "week": "2027-W06",
+    "slug": "bfs-vs-dfs-traversal",
+    "video": "videos/bfs-vs-dfs-traversal.mp4",
+    "youtube": {
+      "title": "BFS vs DFS: Two Ways to Walk the Same Graph",
+      "description": "The same six-node graph, walked two ways: breadth-first explores ring by ring and gives hop counts; depth-first dives down one path before trying the next.\nBoth visit every node exactly once — only the visit order differs.\nMusic: Nocturne in C-sharp minor, Op. 27 No. 1 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n#Shorts #Algorithms #Graphs #DataStructures"
+    },
+    "tiktok": "Same graph, two walk orders. One queue, one stack. Watch BFS and DFS visit the same six nodes.\n\nMusic: Nocturne in C-sharp minor, Op. 27 No. 1 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Algorithms #Graphs #DataStructures #LearnIT",
+    "instagram": "BFS goes wide, DFS goes deep. Same graph, same nodes, different order.\n\nMusic: Nocturne in C-sharp minor, Op. 27 No. 1 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Algorithms #Graphs #DataStructures"
+  },
+  {
+    "date": "2027-02-04",
     "time": "18:00",
     "week": "2027-W06-pm",
     "slug": "tcp-stream-no-boundaries",
@@ -1688,6 +1701,19 @@
     },
     "tiktok": "Why two TCP send() calls arrive glued together in one recv() — and how length-prefix framing fixes it.\n\nMusic: Waltz in F major, Op. 34 No. 3 — Luke Faulkner, CC0.\n\n#Networking #TCP #Programming #LearnIT",
     "instagram": "1 send() != 1 recv(): TCP is a byte stream with no message boundaries. Add length prefixes or delimiters.\n\nMusic: Waltz in F major, Op. 34 No. 3 — Luke Faulkner, CC0.\n\n#Networking #TCP #Coding"
+  },
+  {
+    "date": "2027-02-05",
+    "time": "10:00",
+    "week": "2027-W06",
+    "slug": "topological-sort-dag",
+    "video": "videos/topological-sort-dag.mp4",
+    "youtube": {
+      "title": "Topological Sort: The Order Your Build Steps Must Run In",
+      "description": "Count each task's unfinished inputs, take the ones at zero, and repeat: Kahn's queue-based topological sort.\nTwo tasks can be ready at once (either order is valid), and a cycle would leave a task stuck forever.\nMusic: Nocturne in E major, Op. 62 No. 2 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n#Shorts #Algorithms #Graphs #Programming"
+    },
+    "tiktok": "Which build step can start first? Count inputs to zero. That is topological sorting.\n\nMusic: Nocturne in E major, Op. 62 No. 2 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Algorithms #Graphs #Programming #LearnIT",
+    "instagram": "Topological sort, one badge at a time: zero inputs means ready.\n\nMusic: Nocturne in E major, Op. 62 No. 2 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Algorithms #Graphs #Programming"
   },
   {
     "date": "2027-02-05",
@@ -1704,6 +1730,19 @@
   },
   {
     "date": "2027-02-06",
+    "time": "10:00",
+    "week": "2027-W06",
+    "slug": "trie-prefix-lookup",
+    "video": "videos/trie-prefix-lookup.mp4",
+    "youtube": {
+      "title": "Trie: How Autocomplete Checks Letters, Not Whole Words",
+      "description": "A trie stores one node per common prefix: six toy words typed as 20 letters collapse into 11 nodes.\nChecking a prefix walks one letter per hop — car takes 3 steps no matter how long the word list is. Ca is a prefix, not a word: word-end tags tell the two apart.\nMusic: Nocturne in F-sharp major, Op. 15 No. 2 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n#Shorts #DataStructures #Programming #Algorithms"
+    },
+    "tiktok": "Autocomplete does not scan whole words. It walks letters in a trie — car takes three hops.\n\nMusic: Nocturne in F-sharp major, Op. 15 No. 2 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#DataStructures #Programming #LearnIT",
+    "instagram": "Six words, 20 letters, 11 nodes: a trie shares every prefix.\n\nMusic: Nocturne in F-sharp major, Op. 15 No. 2 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#DataStructures #Programming"
+  },
+  {
+    "date": "2027-02-06",
     "time": "18:00",
     "week": "2027-W06-pm",
     "slug": "ip-mtu-fragmentation",
@@ -1714,6 +1753,19 @@
     },
     "tiktok": "How a 3,000-byte packet splits into 3 fragments for a 1,500-byte Ethernet MTU — and why Linux UDP sets Don't Fragment.\n\nMusic: Mazurka in A-flat major, Op. 50 No. 2 — Xuan He, CC0.\n\n#Networking #IP #Linux #LearnIT",
     "instagram": "1,480 + 1,480 + 40: IPv4 fragmentation offsets (in 8-byte units) and Path MTU Discovery explained.\n\nMusic: Mazurka in A-flat major, Op. 50 No. 2 — Xuan He, CC0.\n\n#Networking #IP #Programming"
+  },
+  {
+    "date": "2027-02-07",
+    "time": "10:00",
+    "week": "2027-W06",
+    "slug": "bloom-filter-bits",
+    "video": "videos/bloom-filter-bits.mp4",
+    "youtube": {
+      "title": "Bloom Filter: Maybe Yes, but Definitely No in 32 Bits",
+      "description": "Two hash functions per key, one 32-bit array: three toy keys set six bits.\nAdded keys always come back \"present\"; a never-added key can come back \"maybe\" (a false positive) — but an empty bit means \"definitely not added\".\nMusic: Mazurka in B-flat minor, Op. 24 No. 4 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n#Shorts #DataStructures #Programming #Algorithms"
+    },
+    "tiktok": "A Bloom filter never forgets an added key — but it can say \"maybe\" for a key that was never there. Watch one lie in 32 bits.\n\nMusic: Mazurka in B-flat minor, Op. 24 No. 4 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#DataStructures #Programming #LearnIT",
+    "instagram": "Three keys, six bits, one false positive: a Bloom filter in a single array.\n\nMusic: Mazurka in B-flat minor, Op. 24 No. 4 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#DataStructures #Programming"
   },
   {
     "date": "2027-02-07",
@@ -1730,6 +1782,19 @@
   },
   {
     "date": "2027-02-08",
+    "time": "10:00",
+    "week": "2027-W06",
+    "slug": "merkle-tree-audit-path",
+    "video": "videos/merkle-tree-audit-path.mp4",
+    "youtube": {
+      "title": "Merkle Proof: Verify One Ledger Entry With Just 3 Hashes",
+      "description": "Eight ledger entries hash up to one root. To prove entry 5 is real, three sibling hashes are enough — replay them and you get the published root back.\nChange a single byte in the entry and the same proof lands on a different root: caught.\nMusic: Polonaise in G-sharp minor, B. 6 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n#Shorts #Cryptography #DataStructures #Programming"
+    },
+    "tiktok": "Three hashes prove one ledger entry out of eight. Change one word and the proof stops matching.\n\nMusic: Polonaise in G-sharp minor, B. 6 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Cryptography #DataStructures #LearnIT",
+    "instagram": "A Merkle audit path: log two sibling hashes per level, one root to trust.\n\nMusic: Polonaise in G-sharp minor, B. 6 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Cryptography #DataStructures"
+  },
+  {
+    "date": "2027-02-08",
     "time": "18:00",
     "week": "2027-W07-pm",
     "slug": "mutex-deadlock-ab-ba",
@@ -1743,6 +1808,19 @@
   },
   {
     "date": "2027-02-09",
+    "time": "10:00",
+    "week": "2027-W06",
+    "slug": "lru-cache-eviction",
+    "video": "videos/lru-cache-eviction.mp4",
+    "youtube": {
+      "title": "LRU Cache: Who Gets Evicted When the Cache Is Full?",
+      "description": "A three-slot LRU cache over a seven-operation trace: reading a key refreshes it, and a full cache evicts the least recently touched key.\nResult: one hit, one miss, two evictions — b never saw it coming.\nMusic: Polonaise in G minor, B. 1 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n#Shorts #Programming #DataStructures #Coding"
+    },
+    "tiktok": "Full cache? Evict whoever was touched longest ago. Watch an LRU cache evict, miss and recover in seven steps.\n\nMusic: Polonaise in G minor, B. 1 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Programming #DataStructures #Coding #LearnIT",
+    "instagram": "Touch refreshes, the front evicts: an LRU cache in three slots.\n\nMusic: Polonaise in G minor, B. 1 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Programming #DataStructures"
+  },
+  {
+    "date": "2027-02-09",
     "time": "18:00",
     "week": "2027-W07-pm",
     "slug": "pipe-buffer-deadlock",
@@ -1753,6 +1831,19 @@
     },
     "tiktok": "Why a Linux pipe freezes past 64 KiB — and how calling wait() before reading stdout deadlocks your script.\n\nMusic: Polonaise in D minor, Op. 71 No. 1 — Luke Faulkner, CC0.\n\n#Linux #Programming #Systems #LearnIT",
     "instagram": "65,536 bytes: the Linux pipe capacity limit that silently deadlocks `wait()` before `read()`.\n\nMusic: Polonaise in D minor, Op. 71 No. 1 — Luke Faulkner, CC0.\n\n#Linux #Programming #Coding"
+  },
+  {
+    "date": "2027-02-10",
+    "time": "10:00",
+    "week": "2027-W06",
+    "slug": "edit-distance-grid",
+    "video": "videos/edit-distance-grid.mp4",
+    "youtube": {
+      "title": "Edit Distance: How Many Edits Turn \"flaw\" Into \"lawn\"?",
+      "description": "A dynamic-programming grid computes the Levenshtein distance cell by cell: matches copy the diagonal, mismatches add one to the cheapest neighbour.\nFor flaw → lawn the corner says 2: delete f, insert n.\nMusic: Polonaise in G-flat major, B. 36 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n#Shorts #Algorithms #Programming #DataStructures"
+    },
+    "tiktok": "How many single-letter edits turn flaw into lawn? Fill the grid, read the corner: two.\n\nMusic: Polonaise in G-flat major, B. 36 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Algorithms #Programming #LearnIT",
+    "instagram": "The edit-distance grid: matches copy the diagonal, mismatches add one to the cheapest neighbour.\n\nMusic: Polonaise in G-flat major, B. 36 — Luke Faulkner, Public domain (PD-author; Musopen recording).\n\n#Algorithms #Programming"
   },
   {
     "date": "2027-02-10",
