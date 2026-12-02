@@ -1430,6 +1430,19 @@
     "instagram": "Hello, world! in tokens: pieces, spaces and numbers.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 20 in A minor, BWV 865 — Kimiko Ishizaka, CC0.\n\n#AI #LLM #Programming #LearnIT"
   },
   {
+    "date": "2027-02-01",
+    "time": "18:00",
+    "week": "2027-W06-pm",
+    "slug": "tcp-listen-backlog",
+    "video": "videos/tcp-listen-backlog.mp4",
+    "youtube": {
+      "title": "What listen(1) Actually Caps on a Linux Server Socket",
+      "description": "Before your server calls accept(), completed TCP handshakes wait in the kernel's accept queue.\nWith listen(1) on Linux, ss -tl shows Send-Q = 1 (allowing Recv-Q up to 2 before overflowing), new clients time out while tcp_abort_on_overflow = 0, and oversized backlogs are silently capped at /proc/sys/net/core/somaxconn (4096).\nMusic: Nocturne in E-flat major, Op. 55 No. 2 — Xuan He, CC0.\n#Shorts #Networking #Linux #TCP"
+    },
+    "tiktok": "What does listen(1) actually limit on a Linux socket? Watch ss -tl Recv-Q fill up and cap out at somaxconn.\n\nMusic: Nocturne in E-flat major, Op. 55 No. 2 — Xuan He, CC0.\n\n#Networking #Linux #TCP #LearnIT",
+    "instagram": "Inside listen(backlog): completed handshakes wait in Recv-Q until accept() drains them — and somaxconn caps the max.\n\nMusic: Nocturne in E-flat major, Op. 55 No. 2 — Xuan He, CC0.\n\n#Networking #Linux #Programming"
+  },
+  {
     "date": "2027-02-02",
     "time": "10:00",
     "week": "2027-W05",
@@ -1443,6 +1456,19 @@
     "instagram": "Dot product and cosine similarity, drawn as arrows. Toy numbers, real math.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 22 in B-flat minor, BWV 867 — Kimiko Ishizaka, CC0.\n\n#AI #MachineLearning #Math #LearnIT"
   },
   {
+    "date": "2027-02-02",
+    "time": "18:00",
+    "week": "2027-W06-pm",
+    "slug": "tcp-time-wait-reuseaddr",
+    "video": "videos/tcp-time-wait-reuseaddr.mp4",
+    "youtube": {
+      "title": "Why Restarting a Server Says Address Already in Use",
+      "description": "When a server closes an active TCP connection first, that 4-tuple enters TIME-WAIT (60 seconds on Linux) so delayed segments from the old connection do not collide with a new one.\nRebinding that port immediately fails with EADDRINUSE (Errno 98) — and on Linux, SO_REUSEADDR only allows rebinding over TIME-WAIT if BOTH the original socket and the new socket enabled SO_REUSEADDR before bind().\nMusic: Waltz in A minor, B. 150 — Aya Higuchi, CC0.\n#Shorts #Networking #TCP #Linux"
+    },
+    "tiktok": "Why restarting a TCP server throws \"Address already in use\" — and the Linux SO_REUSEADDR rule most people miss.\n\nMusic: Waltz in A minor, B. 150 — Aya Higuchi, CC0.\n\n#Networking #TCP #Linux #LearnIT",
+    "instagram": "TIME-WAIT and Errno 98: why Linux requires SO_REUSEADDR on both the old and new sockets to rebind right away.\n\nMusic: Waltz in A minor, B. 150 — Aya Higuchi, CC0.\n\n#Networking #TCP #Programming"
+  },
+  {
     "date": "2027-02-03",
     "time": "10:00",
     "week": "2027-W05",
@@ -1454,5 +1480,161 @@
     },
     "tiktok": "One slope, one small step, a lower loss. And what happens when the step is too big.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 24 in B minor, BWV 869 — Kimiko Ishizaka, CC0.\n\n#AI #MachineLearning #Math #LearnIT",
     "instagram": "Gradient descent as a ball on a curve, with every number shown.\n\nMusic: Well-Tempered Clavier, Book 1: Fugue No. 24 in B minor, BWV 869 — Kimiko Ishizaka, CC0.\n\n#AI #MachineLearning #Math #LearnIT"
+  },
+  {
+    "date": "2027-02-03",
+    "time": "18:00",
+    "week": "2027-W06-pm",
+    "slug": "tcp-nagle-small-writes",
+    "video": "videos/tcp-nagle-small-writes.mp4",
+    "youtube": {
+      "title": "Why Two Tiny TCP Writes Can Stall 40 ms per Round Trip",
+      "description": "Sending two tiny writes before reading a reply can trigger an interaction between Nagle's algorithm (which buffers small writes while unacknowledged data is in flight) and TCP Delayed ACK (~40 ms on Linux).\nOver 5 loopback round trips on this PC, write-write-read took 163.78 ms median, while coalescing into one send() took 0.09 ms and setting TCP_NODELAY took 0.15 ms.\nMusic: Waltz in A-flat major, Op. 64 No. 3 — Veronica van der Knaap, public domain.\n#Shorts #Networking #TCP #Performance"
+    },
+    "tiktok": "Why two tiny send() calls before recv() can stall about 40 ms per round trip — Nagle vs Delayed ACK measured on loopback.\n\nMusic: Waltz in A-flat major, Op. 64 No. 3 — Veronica van der Knaap, public domain.\n\n#Networking #TCP #Performance #LearnIT",
+    "instagram": "Nagle + Delayed ACK: how two 1-byte writes caused a 164 ms stall on loopback, and the two ways to fix it.\n\nMusic: Waltz in A-flat major, Op. 64 No. 3 — Veronica van der Knaap, public domain.\n\n#Networking #TCP #Programming"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "18:00",
+    "week": "2027-W06-pm",
+    "slug": "tcp-stream-no-boundaries",
+    "video": "videos/tcp-stream-no-boundaries.mp4",
+    "youtube": {
+      "title": "TCP Has No Messages: Why Two send() Calls Merge Into One",
+      "description": "TCP provides a reliable, in-order byte stream — not message packets. Two separate send() calls (\"HELLO\" and \"WORLD\") can arrive in a single recv(4096) as b'HELLOWORLD', or split mid-word across recv(4) chunks.\nThe fix: build application framing on top, either with a fixed length prefix (like struct.pack(\"!I\", len(msg))) or a delimiter (like \\r\\n).\nMusic: Waltz in F major, Op. 34 No. 3 — Luke Faulkner, CC0.\n#Shorts #Networking #TCP #Programming"
+    },
+    "tiktok": "Why two TCP send() calls arrive glued together in one recv() — and how length-prefix framing fixes it.\n\nMusic: Waltz in F major, Op. 34 No. 3 — Luke Faulkner, CC0.\n\n#Networking #TCP #Programming #LearnIT",
+    "instagram": "1 send() != 1 recv(): TCP is a byte stream with no message boundaries. Add length prefixes or delimiters.\n\nMusic: Waltz in F major, Op. 34 No. 3 — Luke Faulkner, CC0.\n\n#Networking #TCP #Coding"
+  },
+  {
+    "date": "2027-02-05",
+    "time": "18:00",
+    "week": "2027-W06-pm",
+    "slug": "udp-silent-drop-unconnected",
+    "video": "videos/udp-silent-drop-unconnected.mp4",
+    "youtube": {
+      "title": "Why UDP sendto() Succeeds When Nobody Is Listening",
+      "description": "Because UDP is connectionless (RFC 768), sendto() returns the byte count as soon as the kernel queues your datagram — even if no process listens on that port.\nOn Linux, an ICMP Port Unreachable error arrives asynchronously; without IP_RECVERR, an unconnected socket ignores it, whereas calling connect() on the UDP socket pins the peer so the next send() raises ConnectionRefusedError (errno 111).\nMusic: Mazurka in G major, Op. 50 No. 1 — Xuan He, CC0.\n#Shorts #Networking #UDP #Linux"
+    },
+    "tiktok": "Why UDP sendto() succeeds when nobody is listening — and what calling connect() on a UDP socket actually does.\n\nMusic: Mazurka in G major, Op. 50 No. 1 — Xuan He, CC0.\n\n#Networking #UDP #Linux #LearnIT",
+    "instagram": "Connected vs unconnected UDP sockets: why sendto() returns 4 bytes to a dead port, while connect() surfaces ECONNREFUSED.\n\nMusic: Mazurka in G major, Op. 50 No. 1 — Xuan He, CC0.\n\n#Networking #UDP #Programming"
+  },
+  {
+    "date": "2027-02-06",
+    "time": "18:00",
+    "week": "2027-W06-pm",
+    "slug": "ip-mtu-fragmentation",
+    "video": "videos/ip-mtu-fragmentation.mp4",
+    "youtube": {
+      "title": "How a 3,000-Byte Packet Splits for a 1,500-Byte Link",
+      "description": "Standard Ethernet caps IP datagrams at 1,500 octets (RFC 894). With a 20-byte IPv4 header, each fragment carries up to 1,480 payload bytes (a multiple of 8 bytes, per RFC 791's 8-octet Fragment Offset units).\nA 3,000-byte payload splits into 1,480 (offset 0, MF=1), 1,480 (offset 185, MF=1), and 40 (offset 370, MF=0). On Linux loopback (mtu 65536), sending 65,508 UDP bytes triggers EMSGSIZE because DF is enabled by default.\nMusic: Mazurka in A-flat major, Op. 50 No. 2 — Xuan He, CC0.\n#Shorts #Networking #IP #Linux"
+    },
+    "tiktok": "How a 3,000-byte packet splits into 3 fragments for a 1,500-byte Ethernet MTU — and why Linux UDP sets Don't Fragment.\n\nMusic: Mazurka in A-flat major, Op. 50 No. 2 — Xuan He, CC0.\n\n#Networking #IP #Linux #LearnIT",
+    "instagram": "1,480 + 1,480 + 40: IPv4 fragmentation offsets (in 8-byte units) and Path MTU Discovery explained.\n\nMusic: Mazurka in A-flat major, Op. 50 No. 2 — Xuan He, CC0.\n\n#Networking #IP #Programming"
+  },
+  {
+    "date": "2027-02-07",
+    "time": "18:00",
+    "week": "2027-W06-pm",
+    "slug": "dns-wire-compression",
+    "video": "videos/dns-wire-compression.mp4",
+    "youtube": {
+      "title": "How DNS Shrinks Repeated Names With 2-Byte Pointers",
+      "description": "DNS messages replace dots with length-prefixed labels ending in 0x00 (www.example.com = 17 bytes). Because label lengths never exceed 63 (top two bits 00), RFC 1035 uses top bits 11 (0xC0) to mark a 2-byte compression pointer to an earlier offset in the packet.\nIn our example CNAME + A reply, 0xC00C points to www.example.com at byte 12 and 0xC010 points to example.com at byte 16 — shrinking the packet from 100 bytes to 63 bytes.\nMusic: Mazurka in C-sharp minor, Op. 50 No. 3 — Xuan He, CC0.\n#Shorts #Networking #DNS #Protocols"
+    },
+    "tiktok": "Why DNS packets don't store dots — and how 2-byte pointers (0xC00C) cut repeated names down by 37 bytes.\n\nMusic: Mazurka in C-sharp minor, Op. 50 No. 3 — Xuan He, CC0.\n\n#Networking #DNS #Protocols #LearnIT",
+    "instagram": "Inside RFC 1035 DNS wire compression: length-prefixed labels and 2-byte `0xC0` back-pointers.\n\nMusic: Mazurka in C-sharp minor, Op. 50 No. 3 — Xuan He, CC0.\n\n#Networking #DNS #Programming"
+  },
+  {
+    "date": "2027-02-08",
+    "time": "18:00",
+    "week": "2027-W07-pm",
+    "slug": "mutex-deadlock-ab-ba",
+    "video": "videos/mutex-deadlock-ab-ba.mp4",
+    "youtube": {
+      "title": "Two Threads, Two Locks: How AB-BA Causes a Deadlock",
+      "description": "When Thread 1 acquires Lock A then asks for Lock B while Thread 2 acquires Lock B then asks for Lock A, neither can proceed — a classic AB-BA deadlock.\nIn our Python demo with a barrier, both threads time out waiting (`False`), whereas enforcing one global lock order (`Lock A` before `Lock B`) completes all 2,000 updates cleanly.\nMusic: Grande valse brillante in E-flat major, Op. 18 — Olga Gurevich, CC0.\n#Shorts #Concurrency #Coding #Python"
+    },
+    "tiktok": "Why grabbing two locks in opposite order freezes both threads — and the simple ordering rule that prevents deadlocks.\n\nMusic: Grande valse brillante in E-flat major, Op. 18 — Olga Gurevich, CC0.\n\n#Concurrency #Coding #Python #LearnIT",
+    "instagram": "AB-BA deadlock: Thread 1 holds A wanting B, Thread 2 holds B wanting A. Fix it with global lock ordering.\n\nMusic: Grande valse brillante in E-flat major, Op. 18 — Olga Gurevich, CC0.\n\n#Concurrency #Coding #Programming"
+  },
+  {
+    "date": "2027-02-09",
+    "time": "18:00",
+    "week": "2027-W07-pm",
+    "slug": "pipe-buffer-deadlock",
+    "video": "videos/pipe-buffer-deadlock.mp4",
+    "youtube": {
+      "title": "Why Writing Past 64 KiB Freezes a Linux Pipe",
+      "description": "A Linux pipe is a finite kernel buffer — 16 pages (65,536 bytes on 4 KiB-page systems) by default since Linux 2.6.11 (`pipe(7)`).\nIf a process writes past 65,536 bytes while nobody reads from the other end, `write(2)` blocks (or raises `EAGAIN` if non-blocking). That is why calling `wait()` before reading a subprocess's stdout pipe deadlocks — use `communicate()` or drain pipes concurrently.\nMusic: Polonaise in D minor, Op. 71 No. 1 — Luke Faulkner, CC0.\n#Shorts #Linux #Programming #Systems"
+    },
+    "tiktok": "Why a Linux pipe freezes past 64 KiB — and how calling wait() before reading stdout deadlocks your script.\n\nMusic: Polonaise in D minor, Op. 71 No. 1 — Luke Faulkner, CC0.\n\n#Linux #Programming #Systems #LearnIT",
+    "instagram": "65,536 bytes: the Linux pipe capacity limit that silently deadlocks `wait()` before `read()`.\n\nMusic: Polonaise in D minor, Op. 71 No. 1 — Luke Faulkner, CC0.\n\n#Linux #Programming #Coding"
+  },
+  {
+    "date": "2027-02-10",
+    "time": "18:00",
+    "week": "2027-W07-pm",
+    "slug": "flock-advisory-lock",
+    "video": "videos/flock-advisory-lock.mp4",
+    "youtube": {
+      "title": "Why Linux flock() Only Stops Processes That Check It",
+      "description": "On local Linux filesystems, `flock(2)` applies an advisory lock — not a mandatory hardware wall.\nA second open file descriptor calling `flock(LOCK_EX | LOCK_NB)` fails with `EWOULDBLOCK` (`BlockingIOError`), yet an uncooperative process that simply skips `flock()` can still `write()` straight to the file. Every cooperating process must acquire the lock (or use atomic `rename` / a database).\nMusic: Polonaise in B-flat major, Op. 71 No. 2 — Luke Faulkner, CC0.\n#Shorts #Linux #Systems #Programming"
+    },
+    "tiktok": "Why `flock()` on Linux does not stop a process that ignores the lock — advisory vs mandatory file locks.\n\nMusic: Polonaise in B-flat major, Op. 71 No. 2 — Luke Faulkner, CC0.\n\n#Linux #Systems #Programming #LearnIT",
+    "instagram": "Advisory locks explained: `flock()` blocks cooperating processes with `EWOULDBLOCK`, not uncooperative `write()` calls.\n\nMusic: Polonaise in B-flat major, Op. 71 No. 2 — Luke Faulkner, CC0.\n\n#Linux #Programming #Coding"
+  },
+  {
+    "date": "2027-02-11",
+    "time": "18:00",
+    "week": "2027-W07-pm",
+    "slug": "sqlite-begin-deferred-deadlock",
+    "video": "videos/sqlite-begin-deferred-deadlock.mp4",
+    "youtube": {
+      "title": "Why Two SQLite BEGIN Transactions Crash on Write",
+      "description": "In SQLite, plain `BEGIN` defaults to `BEGIN DEFERRED`: if two connections both run `SELECT` first, both enter a read transaction (`SHARED` lock).\nWhen both then run `UPDATE`, the second cannot upgrade while holding an older snapshot — so SQLite intentionally skips `busy_timeout` (`timeout=5.0`) and returns `SQLITE_BUSY` (`database is locked`) in 0.01 ms to prevent deadlock. Start write transactions with `BEGIN IMMEDIATE` so writers serialize cleanly.\nMusic: Polonaise in F minor, Op. 71 No. 3 — Aya Higuchi, CC0.\n#Shorts #SQLite #Databases #Concurrency"
+    },
+    "tiktok": "Why SQLite ignores your 5-second timeout and crashes in 0.01 ms when two `BEGIN` transactions read before writing.\n\nMusic: Polonaise in F minor, Op. 71 No. 3 — Aya Higuchi, CC0.\n\n#SQLite #Databases #Concurrency #LearnIT",
+    "instagram": "`BEGIN` (deferred) vs `BEGIN IMMEDIATE` in SQLite: why upgrading two read locks into write locks skips `busy_timeout`.\n\nMusic: Polonaise in F minor, Op. 71 No. 3 — Aya Higuchi, CC0.\n\n#SQLite #Databases #Programming"
+  },
+  {
+    "date": "2027-02-12",
+    "time": "18:00",
+    "week": "2027-W07-pm",
+    "slug": "sqlite-snapshot-isolation",
+    "video": "videos/sqlite-snapshot-isolation.mp4",
+    "youtube": {
+      "title": "Another Connection Committed. Why Does SQLite Show Old Data?",
+      "description": "In SQLite's WAL mode (`PRAGMA journal_mode=WAL`), readers and writers run concurrently — and readers get snapshot isolation.\nOnce Connection A runs `BEGIN; SELECT ...`, it sees a frozen snapshot (`100`) for the entire transaction, even after Connection B commits `250`. Run `COMMIT` or `ROLLBACK` to close the old snapshot before reading fresh data (which also prevents the WAL from growing unboundedly).\nMusic: Polonaise in C-sharp minor, Op. 26 No. 1 — Xuan He, CC0.\n#Shorts #SQLite #Databases #Isolation"
+    },
+    "tiktok": "Why another SQLite connection committed new data, yet your `SELECT` still shows the old value — WAL snapshot isolation.\n\nMusic: Polonaise in C-sharp minor, Op. 26 No. 1 — Xuan He, CC0.\n\n#SQLite #Databases #Concurrency #LearnIT",
+    "instagram": "Committed by B (`250`), still `100` in A: how SQLite WAL snapshot isolation freezes reads until your transaction ends.\n\nMusic: Polonaise in C-sharp minor, Op. 26 No. 1 — Xuan He, CC0.\n\n#SQLite #Databases #Coding"
+  },
+  {
+    "date": "2027-02-13",
+    "time": "18:00",
+    "week": "2027-W07-pm",
+    "slug": "semaphore-bounded-pool",
+    "video": "videos/semaphore-bounded-pool.mp4",
+    "youtube": {
+      "title": "Mutex Allows 1, Semaphore Allows K: Guarding a Pool",
+      "description": "A mutex allows only one holder at a time, while a semaphore maintains a counter (`K` permits) so up to `K` workers can use a limited pool concurrently before extra callers block.\nIn Python, prefer `threading.BoundedSemaphore(3)` over plain `Semaphore(3)` for fixed-size pools: an accidental extra `release()` silently increases a plain semaphore's limit to `4`, whereas `BoundedSemaphore` immediately catches the bug with `ValueError`.\nMusic: Piano Sonata No. 8 in C minor 'Pathétique', Op. 13: II. Adagio cantabile — Paul Pitman, CC0.\n#Shorts #Concurrency #Python #Coding"
+    },
+    "tiktok": "Mutex allows 1, semaphore allows K — and why `BoundedSemaphore` catches a release bug that plain `Semaphore` hides.\n\nMusic: Piano Sonata No. 8 in C minor 'Pathétique', Op. 13: II. Adagio cantabile — Paul Pitman, CC0.\n\n#Concurrency #Python #Coding #LearnIT",
+    "instagram": "`Semaphore(3)` vs `BoundedSemaphore(3)`: capping 6 threads to 3 slots and catching over-release bugs immediately.\n\nMusic: Piano Sonata No. 8 in C minor 'Pathétique', Op. 13: II. Adagio cantabile — Paul Pitman, CC0.\n\n#Concurrency #Python #Programming"
+  },
+  {
+    "date": "2027-02-14",
+    "time": "18:00",
+    "week": "2027-W07-pm",
+    "slug": "atomic-file-rename-replace",
+    "video": "videos/atomic-file-rename-replace.mp4",
+    "youtube": {
+      "title": "Never Rewrite Configs in Place: Atomic File Replacement",
+      "description": "Opening a live file in write mode truncates it to zero bytes first, so any concurrent reader can observe an empty or half-written file (`JSONDecodeError`).\nInstead, write the full contents to a temporary file in the same directory, `flush()` and `fsync()`, then call `os.replace()` (POSIX `rename(2)`): the filename swaps atomically to the new inode so old readers finish v1 and new openers see complete v2.\nMusic: Piano Sonata No. 29 in B-flat major 'Hammerklavier', Op. 106: III. Adagio sostenuto — Paul Pitman, CC0.\n#Shorts #Linux #Systems #Programming"
+    },
+    "tiktok": "Never overwrite a live config file in place — how `temp + fsync + os.replace()` swaps inodes atomically on Linux.\n\nMusic: Piano Sonata No. 29 in B-flat major 'Hammerklavier', Op. 106: III. Adagio sostenuto — Paul Pitman, CC0.\n\n#Linux #Systems #Programming #LearnIT",
+    "instagram": "Truncate-in-place = torn reads. Write a temp file in the same folder, `fsync()`, then `os.replace()` atomically.\n\nMusic: Piano Sonata No. 29 in B-flat major 'Hammerklavier', Op. 106: III. Adagio sostenuto — Paul Pitman, CC0.\n\n#Linux #Programming #Coding"
   }
 ]
