@@ -4,9 +4,18 @@
 For every channel it creates the next scheduled posts until the channel holds
 MAX_QUEUED scheduled posts (Buffer free plan: 10). A post is never created twice:
 an entry is skipped when the channel already has a post at that exact time.
-Failed posts are retried in the next free slot (and deleted once rescheduled)
-so they do not keep failing subsequent runs, while still exiting non-zero on
-the run that detected the failure so GitHub sends a notification.
+
+TikTok and Instagram post at the fixed times in schedule.json; a failed post is
+retried in the next free slot.
+
+YouTube is different: Buffer caps posts per YouTube channel in a rolling 24 h window
+(a "temporary fair use" limit on the free plan: 2, then 1 since mid-December 2026).
+So YouTube takes the shorts in schedule.json order, failed ones first, and spaces them
+by the limit Buffer reports. See plan_youtube().
+
+A failed post that was rescheduled is only a warning. The run exits non-zero (GitHub
+sends a notification) when something needs a person: an API error, a failed post that
+matches no short, or a channel with no successful post for STALLED_AFTER.
 
 Env: BUFFER_API_KEY (required), DRY_RUN=1 to only print what would happen.
 """
@@ -32,6 +41,13 @@ SLOTS = ("10:00", "18:00")
 MAX_PER_DAY = 2
 MAX_QUEUED = 10
 MIN_LEAD = dt.timedelta(minutes=30)
+STALLED_AFTER = dt.timedelta(days=3)
+# YouTube: a post goes out up to 8 minutes after its due time, and the 24 h window counts
+# from then, so the same time every day would still hit the limit. Hence 24 h 15 min.
+YT_WINDOW = dt.timedelta(hours=24, minutes=15)
+YT_MIN_GAP = dt.timedelta(hours=8)  # at most two a day, however high the limit is
+YT_STEP = dt.timedelta(minutes=15)
+YT_DAY = (dt.time(10, 0), dt.time(20, 0))  # local posting hours
 THUMB_MS = 1500  # a frame from the title card
 DRY = os.environ.get("DRY_RUN") == "1"
 
@@ -55,7 +71,8 @@ def gql(query: str, variables: dict | None = None) -> dict:
 def all_posts() -> list[dict]:
     q = """query($after: String, $input: PostsInput!) {
       posts(first: 100, after: $after, input: $input) {
-        edges { node { id status dueAt channelId text error { message } } }
+        edges { node { id status via dueAt channelId text error { message }
+                       assets { source } } }
         pageInfo { hasNextPage endCursor }
       } }"""
     out, after = [], None
@@ -131,8 +148,159 @@ def next_free_slot(now: dt.datetime, busy: set[str], day_counts: Counter[dt.date
         d += dt.timedelta(days=1)
 
 
+def parse(t: str) -> dt.datetime:
+    return dt.datetime.fromisoformat(t.replace("Z", "+00:00"))
+
+
+def youtube_entry(p: dict, sched: list[dict]) -> dict | None:
+    """The short a YouTube post belongs to. Not by due time: YouTube posts get moved."""
+    text = " ".join((p.get("text") or "").split())
+    sources = [a.get("source") or "" for a in p.get("assets") or []]
+    for e in sched:
+        if text == " ".join(e["youtube"]["description"].split()) or any(s.endswith("/" + e["video"]) for s in sources):
+            return e
+    return None
+
+
+def youtube_limit() -> int | None:
+    """Posts Buffer allows on the channel per 24 h; None means unlimited."""
+    q = "query($i: DailyPostingLimitsInput!) { dailyPostingLimits(input: $i) { limit } }"
+    return gql(q, {"i": {"channelIds": [CHANNELS["youtube"]]}})["dailyPostingLimits"][0]["limit"]
+
+
+def youtube_times(n: int, now: dt.datetime, others: list[dt.datetime], limit: int | None) -> list[dt.datetime]:
+    """The n earliest posting times that keep the rolling limit, given the other posts' due times."""
+    busy, out = list(others), []
+    t = (now + MIN_LEAD).astimezone(TZ)
+    t = t.replace(minute=t.minute // 15 * 15, second=0, microsecond=0)
+    if t < now + MIN_LEAD:
+        t += YT_STEP
+    while len(out) < n:
+        if t.time() < YT_DAY[0]:
+            t = dt.datetime.combine(t.date(), YT_DAY[0], TZ)
+        elif t.time() > YT_DAY[1]:
+            t = dt.datetime.combine(t.date() + dt.timedelta(days=1), YT_DAY[0], TZ)
+        # Compare in UTC: local arithmetic is an hour off across a clock change.
+        gaps = [abs(t.astimezone(dt.timezone.utc) - b) for b in busy]
+        if (limit is None or sum(g < YT_WINDOW for g in gaps) < limit) and all(g >= YT_MIN_GAP for g in gaps):
+            out.append(t)
+            busy.append(t.astimezone(dt.timezone.utc))
+        else:
+            t += YT_STEP
+    return out
+
+
+def plan_youtube(sched: list[dict], posts: list[dict], now: dt.datetime, limit: int | None) -> list[tuple]:
+    """What the YouTube queue should hold: [(short, its queued post or None, time)], in schedule order.
+
+    Candidates are the queued shorts, the failed ones, and everything after the last short that was
+    sent or queued. A short that is merely missing from Buffer's list is never re-posted, because
+    the list may be incomplete and a duplicate upload is worse than a gap.
+    """
+    order = sorted(sched, key=due)
+    rank = {e["slug"]: i for i, e in enumerate(order)}
+    fixed, queued, failed, reached = [], {}, set(), -1
+    live = 0
+    for p in posts:
+        e = youtube_entry(p, sched)
+        if p["status"] == "error":
+            if e:
+                failed.add(e["slug"])
+            continue
+        if p.get("via") == "network" or p["status"] not in ("sent", "sending", "scheduled"):
+            continue  # uploaded in YouTube Studio (not counted by Buffer), or a draft
+        if e:
+            reached = max(reached, rank[e["slug"]])
+        live += p["status"] != "sent"
+        if e and p["status"] == "scheduled" and parse(p["dueAt"]) - now >= MIN_LEAD:
+            queued[e["slug"]] = p
+        else:
+            fixed.append((parse(p["dueAt"]), e and e["slug"]))
+    if reached < 0:  # no history to continue from: start at the next planned short
+        reached = sum(due(e) - now < MIN_LEAD for e in order) - 1
+    placed = {slug for _, slug in fixed}
+    waiting = [e for e in order if e["slug"] not in queued and e["slug"] not in placed
+               and (e["slug"] in failed or rank[e["slug"]] > reached)]
+    chosen = [e for e in order if e["slug"] in queued] + waiting[:max(0, MAX_QUEUED - live)]
+    chosen.sort(key=due)
+    times = youtube_times(len(chosen), now, [t for t, _ in fixed], limit)
+    return [(e, queued.get(e["slug"]), t) for e, t in zip(chosen, times)]
+
+
+def fill_youtube(sched: list[dict], posts: list[dict], now: dt.datetime) -> int:
+    limit = youtube_limit()
+    print(f"youtube: Buffer allows {'unlimited' if limit is None else limit} posts per 24 h")
+    if limit is not None and limit < 1:
+        print("ERROR youtube: Buffer allows no posts at all; queue left as it is")
+        return 1
+    rc = 0
+    plan = plan_youtube(sched, posts, now, limit)
+    moves = [(e, p, t) for e, p, t in plan if p and parse(p["dueAt"]) != t]
+    # Order the moves so that two posts never share a day on the way: later ones first, from the end.
+    later = sorted((m for m in moves if m[2] > parse(m[1]["dueAt"])), key=lambda m: m[2], reverse=True)
+    earlier = sorted((m for m in moves if m[2] < parse(m[1]["dueAt"])), key=lambda m: m[2])
+    for e, p, t in later + earlier:
+        if DRY:
+            print(f"[dry] youtube: move {e['slug']} from {p['dueAt']} to {iso(t)}")
+            continue
+        fields = {k: v for k, v in post_input("youtube", e, t).items() if k not in ("channelId", "needsApproval")}
+        r = gql(EDIT, {"input": {"id": p["id"], **fields}})["editPost"]
+        if "post" not in r:
+            print(f"ERROR youtube move {e['slug']}: {r.get('message')}")
+            rc = 1
+            continue
+        print(f"youtube: moved {e['slug']} from {p['dueAt']} to {r['post']['dueAt']}")
+    done = {e["slug"] for p in posts if p["status"] in ("sent", "sending", "scheduled") and (e := youtube_entry(p, sched))}
+    added = 0
+    for e, p, t in plan:
+        if p:
+            continue
+        if DRY:
+            print(f"[dry] youtube: {e['slug']} for {iso(t)}")
+        else:
+            r = gql(CREATE, {"input": post_input("youtube", e, t)})["createPost"]
+            if "post" not in r:
+                print(f"ERROR youtube {e['slug']}: {r.get('message')}")
+                rc = 1
+                break
+            print(f"youtube: queued {e['slug']} for {r['post']['dueAt']}")
+        done.add(e["slug"])
+        added += 1
+    for p in posts:
+        if p["status"] != "error":
+            continue
+        e = youtube_entry(p, sched)
+        if e is None:
+            print(f"ERROR youtube: unmatched failed post {p['id']}")
+            rc = 1
+        elif e["slug"] not in done:
+            print(f"DEFER retry youtube {e['slug']}: queue full")
+        elif DRY:
+            print(f"[dry] youtube: delete error post {p['id']} ({e['slug']})")
+        else:
+            d = gql(DELETE, {"input": {"id": p["id"]}})["deletePost"]
+            if "id" not in d:
+                print(f"ERROR youtube delete {p['id']}: {d.get('message')}")
+                rc = 1
+    print(f"youtube: {sum(p['status'] in ('scheduled', 'sending') for p in posts) + added} queued ({added} added)")
+    return rc
+
+
+def stalled(posts: list[dict], now: dt.datetime) -> bool:
+    """True when a channel that has posted before has sent nothing through Buffer for STALLED_AFTER."""
+    sent = [parse(p["dueAt"]) for p in posts
+            if p["status"] == "sent" and p.get("via") != "network" and p.get("dueAt")]
+    return bool(sent) and now - max(sent) > STALLED_AFTER
+
+
 CREATE = """mutation($input: CreatePostInput!) {
   createPost(input: $input) {
+    ... on PostActionSuccess { post { id dueAt status } }
+    ... on MutationError { message }
+  } }"""
+
+EDIT = """mutation($input: EditPostInput!) {
+  editPost(input: $input) {
     ... on PostActionSuccess { post { id dueAt status } }
     ... on MutationError { message }
   } }"""
@@ -150,12 +318,18 @@ def main() -> int:
     now = dt.datetime.now(dt.timezone.utc)
     failed = [p for p in posts if p["status"] == "error"]
     for p in failed:
-        print(f"FAILED post {p['id']} on {p['channelId']} at {p['dueAt']}: {(p.get('error') or {}).get('message')}")
-    rc = 1 if failed else 0
+        print(f"::warning::FAILED post {p['id']} on {p['channelId']} at {p['dueAt']}: {(p.get('error') or {}).get('message')}")
+    rc = 0
     planned = {iso(due(e))[:16] for e in sched}
     sched_days = Counter(dt.date.fromisoformat(e["date"]) for e in sched)
     for platform, cid in CHANNELS.items():
         mine = [p for p in posts if p["channelId"] == cid]
+        if stalled(mine, now):
+            print(f"ERROR {platform}: nothing was published for {STALLED_AFTER.days} days")
+            rc = 1
+        if platform == "youtube":
+            rc = fill_youtube(sched, mine, now) or rc
+            continue
         taken = {p["dueAt"][:16] for p in mine if p.get("dueAt")}
         non_error = [p for p in mine if p["status"] != "error"]
         active_texts = {(p.get("text") or "").strip() for p in non_error}
