@@ -169,5 +169,17 @@ class Fill(unittest.TestCase):
         self.assertFalse(a.stalled([post(11, "sent")], NOW))
 
 
+class ByHand(unittest.TestCase):
+    def test_youtube_by_hand_leaves_the_channel_alone(self):
+        buf = FakeBuffer([post(1, "sent"), post(2, "error"), post(3, "scheduled")], limit=0)
+        before = [dict(p) for p in buf.posts]
+        with mock.patch.object(a, "gql", buf.gql), mock.patch.object(a, "YOUTUBE_BY_HAND", True), \
+                mock.patch.dict(a.CHANNELS, {"youtube": a.CHANNELS["youtube"]}, clear=True), \
+                contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(a.main(), 0)
+        self.assertEqual(buf.posts, before)
+        self.assertEqual(buf.log, [])
+
+
 if __name__ == "__main__":
     unittest.main()

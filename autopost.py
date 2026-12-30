@@ -48,6 +48,10 @@ YT_WINDOW = dt.timedelta(hours=24, minutes=15)
 YT_MIN_GAP = dt.timedelta(hours=8)  # at most two a day, however high the limit is
 YT_STEP = dt.timedelta(minutes=15)
 YT_DAY = (dt.time(10, 0), dt.time(20, 0))  # local posting hours
+# Buffer stopped publishing Shorts on the free plan (limit 0 since 2026-12-29), so Hunor schedules them
+# in YouTube Studio himself. While this is True the job leaves the YouTube channel alone. Before turning it
+# back on, put the shorts already scheduled in Studio into Buffer as sent, or the job posts them again.
+YOUTUBE_BY_HAND = True
 THUMB_MS = 1500  # a frame from the title card
 DRY = os.environ.get("DRY_RUN") == "1"
 
@@ -324,6 +328,9 @@ def main() -> int:
     sched_days = Counter(dt.date.fromisoformat(e["date"]) for e in sched)
     for platform, cid in CHANNELS.items():
         mine = [p for p in posts if p["channelId"] == cid]
+        if platform == "youtube" and YOUTUBE_BY_HAND:
+            print("youtube: scheduled by hand in YouTube Studio (YOUTUBE_BY_HAND); skipped")
+            continue
         if stalled(mine, now):
             print(f"ERROR {platform}: nothing was published for {STALLED_AFTER.days} days")
             rc = 1
